@@ -29,12 +29,18 @@
   function normalize(s) {
     return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   }
+  function encodeAssetPath(path) {
+    var raw = String(path || '').trim();
+    if (!raw) return '';
+    if (/^(https?:\/\/|data:|blob:)/i.test(raw)) return raw;
+    return raw.split('/').map(function (part) { return encodeURIComponent(part); }).join('/');
+  }
 
   /* ---------- Brand / Logo ---------- */
   function renderBrandLogo() {
     var logo = $('brandLogo');
     if (!logo) return;
-    var avatarUrl = (D.profile && D.profile.avatar) ? String(D.profile.avatar).trim() : '';
+    var avatarUrl = encodeAssetPath(D.profile && D.profile.avatar);
     if (!avatarUrl) return;
 
     var img = el('img', {
