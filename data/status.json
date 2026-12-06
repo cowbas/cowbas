@@ -1,1 +1,97 @@
-{ "updatedAt": "", "live": { "isLive": false, "videoUrl": "" }, "ra": {} }
+{
+  "updatedAt": "2026-12-06T20:44:59.831Z",
+  "live": {
+    "isLive": false,
+    "videoUrl": "",
+    "checkedAt": "2026-12-06T20:44:59.204Z"
+  },
+  "ra": {
+    "points": "10.379",
+    "softcorePoints": "0",
+    "truePoints": "68.660",
+    "avatar": "https://media.retroachievements.org/UserPic/cowbas.png",
+    "mastered": "48",
+    "beaten": "4",
+    "recentGames": [
+      {
+        "id": 253,
+        "title": "Super Mario All-Stars",
+        "console": "SNES/Super Famicom",
+        "cover": "https://media.retroachievements.org/Images/066498.png",
+        "achievements": 111,
+        "unlocked": 28,
+        "points": 147,
+        "lastPlayed": "2026-12-05 09:14:37",
+        "url": "https://retroachievements.org/game/253"
+      },
+      {
+        "id": 2279,
+        "title": "Bonk's Adventure",
+        "console": "PC Engine/TurboGrafx-16",
+        "cover": "https://media.retroachievements.org/Images/052489.png",
+        "achievements": 48,
+        "unlocked": 9,
+        "points": 52,
+        "lastPlayed": "2026-12-01 19:55:28",
+        "url": "https://retroachievements.org/game/2279"
+      },
+      {
+        "id": 222,
+        "title": "The Simpsons: Bart vs. the Space Mutants",
+        "console": "Genesis/Mega Drive",
+        "cover": "https://media.retroachievements.org/Images/072794.png",
+        "achievements": 22,
+        "unlocked": 22,
+        "points": 124,
+        "lastPlayed": "2026-12-01 13:16:11",
+        "url": "https://retroachievements.org/game/222"
+      }
+    ],
+    "recentAchievements": [
+      {
+        "title": "Lifesaver XII",
+        "description": "Collect eleven unique 1-UPs in Tall, Tall Mountain without loading the outside more than once.",
+        "points": 10,
+        "game": "Super Mario 64",
+        "console": "Nintendo 64",
+        "badge": "https://media.retroachievements.org/Badge/655511.png",
+        "date": "2026-06-24 17:57:49",
+        "hardcore": true,
+        "url": "https://retroachievements.org/achievement/126542"
+      },
+      {
+        "title": "Submarine Jumps for Red Coins",
+        "description": "Collect the Star 'Pole-Jumping for Red Coins' in Dire, Dire Docks before the submarine moves away.",
+        "points": 25,
+        "game": "Super Mario 64",
+        "console": "Nintendo 64",
+        "badge": "https://media.retroachievements.org/Badge/655459.png",
+        "date": "2026-06-24 16:47:00",
+        "hardcore": true,
+        "url": "https://retroachievements.org/achievement/72201"
+      },
+      {
+        "title": "Lifesaver Fire",
+        "description": "Collect seven 1-UPs in Bowser in the Fire Sea without leaving.",
+        "points": 10,
+        "game": "Super Mario 64",
+        "console": "Nintendo 64",
+        "badge": "https://media.retroachievements.org/Badge/655521.png",
+        "date": "2026-06-21 21:58:20",
+        "hardcore": true,
+        "url": "https://retroachievements.org/achievement/126552"
+      },
+      {
+        "title": "Mario's Speedrun in the Plains",
+        "description": "Win against Koopa the Quick in 34 seconds or less in Bob-omb Battlefield without using the Wing Cap.",
+        "points": 10,
+        "game": "Super Mario 64",
+        "console": "Nintendo 64",
+        "badge": "https://media.retroachievements.org/Badge/655470.png",
+        "date": "2026-06-21 20:56:45",
+        "hardcore": true,
+        "url": "https://retroachievements.org/achievement/72253"
+      }
+    ]
+  }
+}
