@@ -44,11 +44,12 @@ window.SITE_DATA = {
   profile: {
     name: "Cowbas®",
     handle: "@cowbas",
-    avatar: "", // Cole aqui a URL da foto/thumbnail do canal @cowbas (ex.: "https://yt3.googleusercontent.com/..." ou "img/cowbas.jpg")
+    // Altere este caminho/URL quando quiser trocar o thumbnail do brand futuramente:
+    avatar: "assets/Logo Cowbas.jpg",
     subtitle: "RetroGaming, tutoriais e caça às conquistas. Central oficial com comandos da live, RetroAchievements e Hall dos Conquistadores.",
     isLive: false,
     stats: [
-      { value: "8,85 mil", label: "inscritos no YouTube" },
+      { value: "8,87 mil", label: "inscritos no YouTube" },
       { value: "2 mil",    label: "vídeos publicados" },
       { value: "Semanal",  label: "vídeos novos toda semana" },
       { value: "RetroAch.", label: "caçador de conquistas" }
