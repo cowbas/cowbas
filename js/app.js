@@ -33,8 +33,6 @@
   /* ---------- Hero ---------- */
   function renderHero() {
     $('heroSub').textContent = D.profile.subtitle;
-    if (D.profile.isLive) $('liveBadge').hidden = false;
-
     var actions = $('heroActions');
     actions.appendChild(extLink(D.links[0].url, 'btn btn--primary', ['▶ YouTube']));
     actions.appendChild(extLink(D.retroachievements.url, 'btn', ['🏆 RetroAchievements']));
@@ -130,8 +128,40 @@
   }
 
   /* ---------- RetroAchievements ---------- */
+  /* Status da live (vem de data/status.json, gerado pelo GitHub Actions) */
+  function renderLive(live) {
+    var b = $('liveBadge');
+    var on = !!(live && live.isLive);
+    b.className = 'badge ' + (on ? 'badge--live' : 'badge--off');
+    b.textContent = on ? '● ONLINE' : '● OFFLINE';
+    b.href = on && live.videoUrl ? live.videoUrl : D.links[0].url + '/live';
+    b.title = on ? 'Ao vivo agora no YouTube' : 'Canal offline no momento';
+  }
+
+  function achievementItem(a) {
+    var badge = el('div', { class: 'ach__badge', 'aria-hidden': 'true' }, a.badge ? [el('img', { src: a.badge, alt: '', loading: 'lazy' })] : ['🏆']);
+    var when = a.date ? ' · ' + formatDateTime(a.date) : '';
+    var title = a.title + (a.hardcore ? ' (hardcore)' : '');
+    return el('li', { class: 'ach' }, [
+      badge,
+      el('div', {}, [
+        el('strong', { text: title }),
+        el('span', { text: a.game + (a.console ? ' · ' + a.console : '') + when }),
+        el('span', { text: a.description || '' })
+      ]),
+      el('span', { class: 'ach__pts', text: '+' + a.points })
+    ]);
+  }
+
+  function formatDateTime(s) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})[ T](\d{2}):(\d{2})/.exec(s || '');
+    return m ? m[3] + '/' + m[2] + ' ' + m[4] + ':' + m[5] : '';
+  }
+
   function renderRA() {
     var ra = D.retroachievements;
+    $('raWrap').textContent = '';
+    $('raGames').textContent = '';
     var avatar = el('div', { class: 'avatar', 'aria-hidden': 'true' }, ra.avatar ? [el('img', { src: ra.avatar, alt: '', loading: 'lazy' })] : [ra.user.charAt(0).toUpperCase()]);
 
     function kpi(v, l) { return el('div', { class: 'kpi' }, [el('strong', { text: v }), el('span', { text: l })]); }
@@ -148,14 +178,17 @@
     ]);
     $('raWrap').appendChild(profile);
 
-    var about = el('div', { class: 'card' }, [
-      el('h3', { class: 'subhead', style: 'margin-top:0', text: 'Sobre' }),
-      el('p', { class: 'section__lead', text: 'Acompanhe as conquistas desbloqueadas ao vivo, jogos zerados e masteries. Os números aqui são mantidos em js/data.js; o perfil oficial sempre tem os dados em tempo real.' })
-    ]);
-    $('raWrap').appendChild(about);
+    var list = el('ul', { class: 'ach-list' });
+    (ra.recentAchievements || []).slice(0, 4).forEach(function (a) { list.appendChild(achievementItem(a)); });
+    if (!list.children.length) list.appendChild(el('li', { class: 'updated', text: 'Sem conquistas recentes para mostrar.' }));
+    $('raWrap').appendChild(el('div', { class: 'card' }, [
+      el('h3', { class: 'subhead', style: 'margin-top:0', text: '4 últimas conquistas' }),
+      list
+    ]));
 
     var games = $('raGames');
-    ra.featured.forEach(function (g) {
+    var gamesList = (ra.recentGames && ra.recentGames.length) ? ra.recentGames : ra.featured;
+    gamesList.forEach(function (g) {
       var pct = g.achievements ? Math.round((g.unlocked / g.achievements) * 100) : 0;
       var cover = el('div', { class: 'cover', 'aria-hidden': 'true' }, g.cover ? [el('img', { src: g.cover, alt: '', loading: 'lazy' })] : [g.title.charAt(0)]);
       var pills = [];
@@ -230,6 +263,22 @@
   renderLinks(D.links, 'linksGrid');
   renderLinks(D.playlists, 'playlistsGrid');
   $('year').textContent = new Date().getFullYear();
+
+  /* Carrega data/status.json (atualizado de hora em hora pelo GitHub Actions).
+     Se não existir ainda (ou abrir via file://), o site usa os valores de data.js. */
+  fetch('data/status.json?t=' + Date.now(), { cache: 'no-store' })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (s) {
+      var ra = D.retroachievements;
+      var r = s.ra || {};
+      ['avatar', 'recentGames', 'recentAchievements'].forEach(function (k) { if (r[k] && r[k].length !== 0) ra[k] = r[k]; });
+      ['points', 'mastered', 'beaten'].forEach(function (k) { if (r[k] !== undefined) ra.summary[k] = r[k]; });
+      if (s.updatedAt) ra.updated = s.updatedAt.slice(0, 10);
+      renderRA();
+      renderLive(s.live);
+    })
+    .catch(function () { renderLive(null); });
+
 
   var timer;
   $('cmdSearch').addEventListener('input', function (e) {
