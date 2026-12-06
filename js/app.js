@@ -27,7 +27,7 @@
     return el('a', { href: href, class: cls, target: '_blank', rel: 'noopener noreferrer' }, children);
   }
   function normalize(s) {
-    return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+    return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   }
 
   /* ---------- Hero ---------- */
@@ -46,7 +46,7 @@
   }
 
   /* ---------- Comandos ---------- */
-  var state = { query: '', category: 'todos' };
+  var state = { query: '', category: 'todos', voiceQuery: '' };
   var catLabel = {};
   D.categories.forEach(function (c) { catLabel[c.id] = c.label; });
 
@@ -120,6 +120,50 @@
     $('cmdEmpty').hidden = list.length !== 0;
   }
 
+  /* ---------- Vozes de TTS ---------- */
+  function renderVoices() {
+    var grid = $('voiceGrid');
+    if (!grid) return;
+    grid.textContent = '';
+    var q = normalize(state.voiceQuery);
+    var voices = (D.ttsVoices || []).filter(function (v) {
+      return !q || normalize(v).indexOf(q) !== -1;
+    });
+
+    voices.forEach(function (v) {
+      var cmd = '!' + v;
+      var btn = el('button', { type: 'button', class: 'btn btn--sm', 'aria-label': 'Copiar voz ' + cmd, text: 'Copiar' });
+      btn.addEventListener('click', function () { copyText(cmd + ' ', btn); });
+      grid.appendChild(el('article', { class: 'card cmd' }, [
+        el('div', { class: 'cmd__head' }, [el('code', { class: 'cmd__code', text: cmd }), btn]),
+        el('p', { class: 'cmd__desc', text: 'Digite ' + cmd + ' seguido da sua mensagem.' }),
+        el('div', { class: 'cmd__foot' }, [el('span', { class: 'tag tag--voz', text: 'Voz TTS' })])
+      ]));
+    });
+
+    var countEl = $('voiceCount');
+    if (countEl) countEl.textContent = voices.length + (voices.length === 1 ? ' voz disponível' : ' vozes disponíveis');
+    var emptyEl = $('voiceEmpty');
+    if (emptyEl) emptyEl.hidden = voices.length !== 0;
+  }
+
+  /* ---------- Emoções de TTS ---------- */
+  function renderEmotions() {
+    var grid = $('emotionGrid');
+    if (!grid) return;
+    grid.textContent = '';
+    (D.ttsEmotions || []).forEach(function (em) {
+      var prefix = '!cowbas ' + em.id;
+      var btn = el('button', { type: 'button', class: 'btn btn--sm', 'aria-label': 'Copiar emoção ' + em.id, text: 'Copiar' });
+      btn.addEventListener('click', function () { copyText(prefix + ' ', btn); });
+      grid.appendChild(el('article', { class: 'card cmd' }, [
+        el('div', { class: 'cmd__head' }, [el('code', { class: 'cmd__code', text: em.id }), btn]),
+        el('p', { class: 'cmd__desc', text: em.style + ' · Ex.: ' + em.example }),
+        el('div', { class: 'cmd__foot' }, [el('span', { class: 'tag tag--voz', text: 'Emoção' })])
+      ]));
+    });
+  }
+
   function renderFallback() {
     var f = D.voiceFallback;
     var box = $('voiceFallback');
@@ -160,8 +204,7 @@
 
   function renderRA() {
     var ra = D.retroachievements;
-    $('raWrap').textContent = '';
-    $('raGames').textContent = '';
+    $('raWrap').textContent = '';$('raGames').textContent = '';
     var avatar = el('div', { class: 'avatar', 'aria-hidden': 'true' }, ra.avatar ? [el('img', { src: ra.avatar, alt: '', loading: 'lazy' })] : [ra.user.charAt(0).toUpperCase()]);
 
     function kpi(v, l) { return el('div', { class: 'kpi' }, [el('strong', { text: v }), el('span', { text: l })]); }
@@ -258,6 +301,8 @@
   renderFilters();
   renderFallback();
   renderCommands();
+  renderVoices();
+  renderEmotions();
   renderRA();
   renderHall();
   renderLinks(D.links, 'linksGrid');
@@ -286,4 +331,11 @@
     var v = e.target.value;
     timer = setTimeout(function () { state.query = v; renderCommands(); }, 80);
   });
-})();
+
+  var voiceTimer;
+  var voiceInput = $('voiceSearch');
+  if (voiceInput) {
+    voiceInput.addEventListener('input', function (e) {
+      clearTimeout(voiceTimer);
+      var v = e.target.value;
+      voiceTimer = setTimeout(function () { state.voiceQuery = v; render
