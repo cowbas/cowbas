@@ -36,13 +36,33 @@
     return raw.split('/').map(function (part) { return encodeURIComponent(part); }).join('/');
   }
 
-  /* ---------- Brand / Logo ---------- */
+  /* ---------- Brand / Logo & Favicon ---------- */
+  var FALLBACK_FAVICON = 'data:image/svg+xml,' + encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#0d0f14"/><text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-weight="700" font-size="34">C</text></svg>'
+  );
+
+  function setFaviconHref(href) {
+    var link = $('siteFavicon');
+    if (!link) {
+      link = document.createElement('link');
+      link.id = 'siteFavicon';
+      link.rel = 'icon';
+      document.head.appendChild(link);
+    }
+    link.href = href || FALLBACK_FAVICON;
+  }
+
   function renderBrandLogo() {
     var logo = $('brandLogo');
-    if (!logo) return;
     var avatarUrl = encodeAssetPath(D.profile && D.profile.avatar);
-    if (!avatarUrl) return;
+    if (!avatarUrl) {
+      setFaviconHref(FALLBACK_FAVICON);
+      return;
+    }
 
+    setFaviconHref(avatarUrl);
+
+    if (!logo) return;
     var img = el('img', {
       src: avatarUrl,
       alt: D.profile.name || 'Cowbas',
@@ -51,6 +71,7 @@
     });
     img.addEventListener('error', function () {
       logo.textContent = 'C';
+      setFaviconHref(FALLBACK_FAVICON);
     });
     logo.textContent = '';
     logo.appendChild(img);
@@ -72,7 +93,17 @@
   }
 
   /* ---------- Comandos ---------- */
-  var state = { query: '', category: 'todos', voiceQuery: '', emotionQuery: '' };
+  var state = {
+    query: '',
+    category: 'todos',
+    voiceQuery: '',
+    emotionQuery: '',
+    basicQuery: '',
+    voiceCmdQuery: '',
+    memeQuery: '',
+    filterQuery: '',
+    modQuery: ''
+  };
   var catLabel = {};
   D.categories.forEach(function (c) { catLabel[c.id] = c.label; });
 
@@ -144,6 +175,108 @@
 
     $('cmdCount').textContent = list.length + (list.length === 1 ? ' comando' : ' comandos');
     $('cmdEmpty').hidden = list.length !== 0;
+  }
+
+  function renderSimpleCommandSection(opts) {
+    var grid = $(opts.gridId);
+    if (!grid) return;
+    grid.textContent = '';
+    var q = normalize(opts.query);
+    var items = (opts.items || []).filter(function (cmd) {
+      return !q || normalize(cmd).indexOf(q) !== -1;
+    });
+
+    items.forEach(function (cmd) {
+      var btn = el('button', { type: 'button', class: 'btn btn--sm', 'aria-label': 'Copiar comando ' + cmd, text: 'Copiar' });
+      btn.addEventListener('click', function () { copyText(cmd, btn); });
+      grid.appendChild(el('article', { class: 'card cmd' }, [
+        el('div', { class: 'cmd__head' }, [el('code', { class: 'cmd__code', text: cmd }), btn]),
+        el('p', { class: 'cmd__desc', text: opts.descBuilder(cmd) }),
+        el('div', { class: 'cmd__foot' }, [el('span', { class: 'tag ' + opts.tagClass, text: opts.tagText })])
+      ]));
+    });
+
+    var countEl = $(opts.countId);
+    if (countEl) {
+      countEl.textContent = items.length + (items.length === 1 ? ' ' + opts.singular : ' ' + opts.plural);
+    }
+    var emptyEl = $(opts.emptyId);
+    if (emptyEl) emptyEl.hidden = items.length !== 0;
+  }
+
+  function renderBasicCommands() {
+    renderSimpleCommandSection({
+      gridId: 'basicGrid',
+      countId: 'basicCount',
+      emptyId: 'basicEmpty',
+      query: state.basicQuery,
+      items: D.basicCommands,
+      singular: 'comando básico',
+      plural: 'comandos básicos',
+      tagClass: 'tag--info',
+      tagText: 'Básico',
+      descBuilder: function (cmd) { return 'Digite ' + cmd + ' no chat.'; }
+    });
+  }
+
+  function renderVoiceCommands() {
+    renderSimpleCommandSection({
+      gridId: 'voiceCmdGrid',
+      countId: 'voiceCmdCount',
+      emptyId: 'voiceCmdEmpty',
+      query: state.voiceCmdQuery,
+      items: D.voiceCommands,
+      singular: 'comando de voz',
+      plural: 'comandos de voz',
+      tagClass: 'tag--voz',
+      tagText: 'Comando de Voz',
+      descBuilder: function (cmd) { return 'Aciona o áudio ' + cmd + ' no chat.'; }
+    });
+  }
+
+  function renderMemeCommands() {
+    renderSimpleCommandSection({
+      gridId: 'memeGrid',
+      countId: 'memeCount',
+      emptyId: 'memeEmpty',
+      query: state.memeQuery,
+      items: D.memeCommands,
+      singular: 'meme disponível',
+      plural: 'memes disponíveis',
+      tagClass: 'tag--minigames',
+      tagText: 'Memes',
+      descBuilder: function (cmd) { return 'Dispara o meme ' + cmd + ' no chat.'; }
+    });
+  }
+
+  function renderFilterCommands() {
+    renderSimpleCommandSection({
+      gridId: 'filterGrid',
+      countId: 'filterCount',
+      emptyId: 'filterEmpty',
+      query: state.filterQuery,
+      items: D.filterCommands,
+      singular: 'filtro disponível',
+      plural: 'filtros disponíveis',
+      tagClass: 'tag--info',
+      tagText: 'Filtro Webcam',
+      descBuilder: function (cmd) { return 'Aplica o filtro de webcam ' + cmd + '.'; }
+    });
+  }
+
+  function renderModCommands() {
+    renderSimpleCommandSection({
+      gridId: 'modGrid',
+      countId: 'modCount',
+      emptyId: 'modEmpty',
+      query: state.modQuery,
+      items: D.modCommands,
+      singular: 'comando de moderador',
+      plural: 'comandos de moderadores',
+      tagClass: 'tag--minigames',
+      tagText: 'Moderadores',
+      descBuilder: function (cmd) { return 'Uso exclusivo de moderadores: ' + cmd + '.'; }
+    });
   }
 
   /* ---------- Vozes de TTS ---------- */
@@ -339,6 +472,11 @@
   renderFilters();
   renderFallback();
   renderCommands();
+  renderBasicCommands();
+  renderVoiceCommands();
+  renderMemeCommands();
+  renderFilterCommands();
+  renderModCommands();
   renderVoices();
   renderEmotions();
   renderRA();
@@ -362,31 +500,23 @@
     })
     .catch(function () { renderLive(null); });
 
-
-  var timer;
-  $('cmdSearch').addEventListener('input', function (e) {
-    clearTimeout(timer);
-    var v = e.target.value;
-    timer = setTimeout(function () { state.query = v; renderCommands(); }, 80);
-  });
-
-  var voiceTimer;
-  var voiceInput = $('voiceSearch');
-  if (voiceInput) {
-    voiceInput.addEventListener('input', function (e) {
-      clearTimeout(voiceTimer);
+  function bindSearch(inputId, stateKey, renderFn) {
+    var input = $(inputId);
+    if (!input) return;
+    var t;
+    input.addEventListener('input', function (e) {
+      clearTimeout(t);
       var v = e.target.value;
-      voiceTimer = setTimeout(function () { state.voiceQuery = v; renderVoices(); }, 80);
+      t = setTimeout(function () { state[stateKey] = v; renderFn(); }, 80);
     });
   }
 
-  var emotionTimer;
-  var emotionInput = $('emotionSearch');
-  if (emotionInput) {
-    emotionInput.addEventListener('input', function (e) {
-      clearTimeout(emotionTimer);
-      var v = e.target.value;
-      emotionTimer = setTimeout(function () { state.emotionQuery = v; renderEmotions(); }, 80);
-    });
-  }
+  bindSearch('cmdSearch', 'query', renderCommands);
+  bindSearch('basicSearch', 'basicQuery', renderBasicCommands);
+  bindSearch('voiceCmdSearch', 'voiceCmdQuery', renderVoiceCommands);
+  bindSearch('memeSearch', 'memeQuery', renderMemeCommands);
+  bindSearch('filterSearch', 'filterQuery', renderFilterCommands);
+  bindSearch('modSearch', 'modQuery', renderModCommands);
+  bindSearch('voiceSearch', 'voiceQuery', renderVoices);
+  bindSearch('emotionSearch', 'emotionQuery', renderEmotions);
 })();
