@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cowbas® | Hub Oficial</title>
-  <meta name="description" content="Central oficial do Cowbas®: comandos da live, vozes TTS, emoções, RetroAchievements, Hall dos Conquistadores e canal do YouTube.">
+  <meta name="description" content="Central oficial do Cowbas®: comandos da live, vozes TTS, emoções, memes, filtros de webcam, RetroAchievements, Hall dos Conquistadores e canal do YouTube.">
   <meta name="theme-color" content="#0d0f14">
   <link rel="icon" id="siteFavicon" href="assets/Logo%20Cowbas.jpg" sizes="any">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,7 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <style>
-    /* Scrollbar limitando a visualização para 6 itens nas grades de Vozes e Emoções */
+    /* Scrollbar limitando a visualização para 6 itens nas grades */
     .scroll-6 {
       max-height: 290px;
       overflow-y: auto;
@@ -58,10 +58,15 @@
       </div>
       <nav class="nav" aria-label="Seções do site">
         <a href="#comandos">Comandos</a>
-        <a href="#vozes">Vozes</a>
+        <a href="#basicos">Básicos</a>
+        <a href="#comandos-voz">Comandos de Voz</a>
+        <a href="#memes">Memes</a>
+        <a href="#filtros">Filtros</a>
+        <a href="#moderadores">Moderadores</a>
+        <a href="#vozes">TTS</a>
         <a href="#emocoes">Emoções</a>
         <a href="#retroachievements">RetroAchievements</a>
-        <a href="#hall">Hall dos Conquistadores</a>
+        <a href="#hall">Hall</a>
         <a href="#canal">Canal &amp; Links</a>
       </nav>
     </div>
@@ -99,7 +104,97 @@
       </div>
     </section>
 
-    <section class="section section--alt" id="vozes" aria-labelledby="h-vozes">
+    <section class="section section--alt" id="basicos" aria-labelledby="h-basicos">
+      <div class="container">
+        <h2 id="h-basicos"><span class="h-ico">📌</span> Comandos Básicos</h2>
+        <p class="section__lead">Atalhos gerais do canal, links, fichas, rankings e informações.</p>
+
+        <div class="toolbar">
+          <label class="search" for="basicSearch">
+            <span class="sr-only">Buscar comando básico</span>
+            <input id="basicSearch" type="search" placeholder="Buscar comando básico (ex.: !pix, !discord, !rank)…" autocomplete="off">
+          </label>
+        </div>
+
+        <p class="count" id="basicCount" aria-live="polite"></p>
+        <div class="grid grid--cmd scroll-6" id="basicGrid"></div>
+        <p class="empty" id="basicEmpty" hidden>Nenhum comando básico encontrado. Tente outro termo.</p>
+      </div>
+    </section>
+
+    <section class="section" id="comandos-voz" aria-labelledby="h-comandos-voz">
+      <div class="container">
+        <h2 id="h-comandos-voz"><span class="h-ico">🔊</span> Comandos de Voz</h2>
+        <p class="section__lead">Áudios e reações rápidas para disparar no chat.</p>
+
+        <div class="toolbar">
+          <label class="search" for="voiceCmdSearch">
+            <span class="sr-only">Buscar comando de voz</span>
+            <input id="voiceCmdSearch" type="search" placeholder="Buscar comando de voz (ex.: !uepa, !tiringa, !xaropinho)…" autocomplete="off">
+          </label>
+        </div>
+
+        <p class="count" id="voiceCmdCount" aria-live="polite"></p>
+        <div class="grid grid--cmd scroll-6" id="voiceCmdGrid"></div>
+        <p class="empty" id="voiceCmdEmpty" hidden>Nenhum comando de voz encontrado. Tente outro termo.</p>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="memes" aria-labelledby="h-memes">
+      <div class="container">
+        <h2 id="h-memes"><span class="h-ico">😂</span> Memes</h2>
+        <p class="section__lead">Comandos de memes para mandar no chat durante a live.</p>
+
+        <div class="toolbar">
+          <label class="search" for="memeSearch">
+            <span class="sr-only">Buscar meme</span>
+            <input id="memeSearch" type="search" placeholder="Buscar meme (ex.: !fazol, !charlene, !salveamigo)…" autocomplete="off">
+          </label>
+        </div>
+
+        <p class="count" id="memeCount" aria-live="polite"></p>
+        <div class="grid grid--cmd scroll-6" id="memeGrid"></div>
+        <p class="empty" id="memeEmpty" hidden>Nenhum meme encontrado. Tente outro termo.</p>
+      </div>
+    </section>
+
+    <section class="section" id="filtros" aria-labelledby="h-filtros">
+      <div class="container">
+        <h2 id="h-filtros"><span class="h-ico">📷</span> Filtros de Webcam</h2>
+        <p class="section__lead">Efeitos e filtros visuais para aplicar na webcam.</p>
+
+        <div class="toolbar">
+          <label class="search" for="filterSearch">
+            <span class="sr-only">Buscar filtro de webcam</span>
+            <input id="filterSearch" type="search" placeholder="Buscar filtro (ex.: !superman, !coringa, !dançagatinho)…" autocomplete="off">
+          </label>
+        </div>
+
+        <p class="count" id="filterCount" aria-live="polite"></p>
+        <div class="grid grid--cmd scroll-6" id="filterGrid"></div>
+        <p class="empty" id="filterEmpty" hidden>Nenhum filtro encontrado. Tente outro termo.</p>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="moderadores" aria-labelledby="h-moderadores">
+      <div class="container">
+        <h2 id="h-moderadores"><span class="h-ico">🛡</span> Comandos exclusivos para moderadores</h2>
+        <p class="section__lead">Comandos administrativos reservados para a equipe de moderação.</p>
+
+        <div class="toolbar">
+          <label class="search" for="modSearch">
+            <span class="sr-only">Buscar comando de moderador</span>
+            <input id="modSearch" type="search" placeholder="Buscar comando de moderador (ex.: !pausa, !fecharlive)…" autocomplete="off">
+          </label>
+        </div>
+
+        <p class="count" id="modCount" aria-live="polite"></p>
+        <div class="grid grid--cmd scroll-6" id="modGrid"></div>
+        <p class="empty" id="modEmpty" hidden>Nenhum comando de moderador encontrado. Tente outro termo.</p>
+      </div>
+    </section>
+
+    <section class="section" id="vozes" aria-labelledby="h-vozes">
       <div class="container">
         <h2 id="h-vozes"><span class="h-ico">🎙</span> Vozes disponíveis (TTS)</h2>
         <p class="section__lead">Digite <code>!nome_da_voz sua mensagem</code> no chat para falar com a voz escolhida.</p>
@@ -119,7 +214,7 @@
       </div>
     </section>
 
-    <section class="section" id="emocoes" aria-labelledby="h-emocoes">
+    <section class="section section--alt" id="emocoes" aria-labelledby="h-emocoes">
       <div class="container">
         <h2 id="h-emocoes"><span class="h-ico">🎭</span> Emoções de Voz</h2>
         <p class="section__lead">Combine uma emoção com a voz para mudar o tom da fala (ex.: <code>!cowbas animado hoje é dia de vitória!</code>).</p>
@@ -137,7 +232,7 @@
       </div>
     </section>
 
-    <section class="section section--alt" id="retroachievements" aria-labelledby="h-ra">
+    <section class="section" id="retroachievements" aria-labelledby="h-ra">
       <div class="container">
         <h2 id="h-ra"><span class="h-ico">🏆</span> RetroAchievements</h2>
         <div class="ra" id="raWrap"></div>
@@ -146,14 +241,14 @@
       </div>
     </section>
 
-    <section class="section" id="hall" aria-labelledby="h-hall">
+    <section class="section section--alt" id="hall" aria-labelledby="h-hall">
       <div class="container">
         <h2 id="h-hall"><span class="h-ico">🥇</span> Hall dos Conquistadores</h2>
         <div class="hall" id="hallWrap"></div>
       </div>
     </section>
 
-    <section class="section section--alt" id="canal" aria-labelledby="h-canal">
+    <section class="section" id="canal" aria-labelledby="h-canal">
       <div class="container">
         <h2 id="h-canal"><span class="h-ico">▶</span> Canal do YouTube &amp; Links</h2>
         <div class="grid grid--links" id="linksGrid"></div>
