@@ -30,6 +30,26 @@
     return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   }
 
+  /* ---------- Brand / Logo ---------- */
+  function renderBrandLogo() {
+    var logo = $('brandLogo');
+    if (!logo) return;
+    var avatarUrl = (D.profile && D.profile.avatar) ? String(D.profile.avatar).trim() : '';
+    if (!avatarUrl) return;
+
+    var img = el('img', {
+      src: avatarUrl,
+      alt: D.profile.name || 'Cowbas',
+      loading: 'eager',
+      style: 'width:100%;height:100%;object-fit:cover;border-radius:inherit;display:block;'
+    });
+    img.addEventListener('error', function () {
+      logo.textContent = 'C';
+    });
+    logo.textContent = '';
+    logo.appendChild(img);
+  }
+
   /* ---------- Hero ---------- */
   function renderHero() {
     $('heroSub').textContent = D.profile.subtitle;
@@ -308,6 +328,7 @@
   }
 
   /* ---------- Init ---------- */
+  renderBrandLogo();
   renderHero();
   renderFilters();
   renderFallback();
