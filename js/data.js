@@ -86,4 +86,85 @@ window.SITE_DATA = {
     { id: "enfase",     style: "Destaca a fala",         example: "!cowbas enfase isso é muito importante" },
     { id: "assustado",  style: "Susto e pânico",         example: "!cowbas assustado que barulho foi esse?" },
     { id: "cansado",    style: "Voz de sono",            example: "!cowbas cansado hoje não dá mais" },
-    { id: "confuso",    style: "Sem entender nada",
+    { id: "confuso",    style: "Sem entender nada",      example: "!cowbas confuso mas o que aconteceu?" },
+    { id: "debochado",  style: "Ironia",                 example: "!cowbas debochado parabéns pelo esforço" },
+    { id: "surpreso",   style: "Choque",                 example: "!cowbas surpreso não acredito nisso" },
+    { id: "sarcástico", style: "Zoeira fina",            example: "!cowbas sarcástico claro, foi uma ótima ideia" }
+  ],
+
+  commands: [
+    { id: "voz-personagem",  command: "!<voz> texto",               desc: "Faz o personagem escolhido falar sua mensagem na live (ex.: !goku oi chat).", category: "voz" },
+    { id: "voz-emocao",      command: "!cowbas animado texto",      desc: "Fala o texto aplicando uma emoção (ex.: animado, raivoso, narrador, troll).", category: "voz" },
+    { id: "mg-tigrinho",     command: "!tigrinho 500",              desc: "Sistema de apostas: informe o valor em seguida (ex.: !tigrinho 500). Máximo permitido: 25k.", category: "minigames" },
+    { id: "mg-roubar",       command: "!roubar",                    desc: "Tenta roubar moedas de outro participante no chat.", category: "minigames" },
+    { id: "mg-seguranca",    command: "!segurança",                 desc: "Ativa proteção contra tentativas de roubo no chat.", category: "minigames" },
+    { id: "mg-enviar",       command: "!enviar @pessoa $quantidade", desc: "Transfere moedas para outra pessoa do chat (ex.: !enviar @cowbas 100).", category: "minigames" },
+    { id: "chat-sorteio",    command: "!sorteio",                   desc: "Entra no sorteio ativo da live.", category: "chat" },
+    { id: "chat-jogo",       command: "!jogo",                      desc: "Mostra qual jogo está rolando agora.", category: "chat" },
+    { id: "info-ra",         command: "!ra",                        desc: "Mostra o link do perfil no RetroAchievements.", category: "info" },
+    { id: "info-hall",       command: "!hall",                      desc: "Mostra o link do Hall dos Conquistadores.", category: "info" },
+    { id: "info-canal",      command: "!canal",                     desc: "Link do canal e das redes sociais.", category: "info" }
+  ],
+
+  /* Link de referência/fallback para o Comando de Voz (biolink antigo) */
+  voiceFallback: {
+    label: "Acessar o Comando de Voz no biolink",
+    url: "https://biolink.website/comandodevoz",
+    note: "Se algo não aparecer aqui, a página original continua disponível:"
+  },
+
+  /* ---------- RetroAchievements ---------- */
+  retroachievements: {
+    user: "Cowbas",
+    url: "https://retroachievements.org/user/Cowbas",
+    avatar: "",
+    updated: "2026-11-27",
+    summary: {
+      points: "—",
+      softcore: "—",
+      mastered: "—",
+      beaten: "—"
+    },
+    featured: [
+      {
+        title: "Hellfire",
+        console: "Mega Drive",
+        cover: "",
+        achievements: 23,
+        unlocked: 22,
+        points: 238,
+        retroPoints: "12.53",
+        status: "Zerado (beaten)",
+        rarity: "4 conquistas raras",
+        url: "https://retroachievements.org/user/Cowbas"
+      }
+    ]
+  },
+
+  /* ---------- Hall dos Conquistadores ---------- */
+  hall: {
+    name: "Hall dos Conquistadores",
+    url: "https://halldosconquistadores.wpcomstaging.com/cowbas/",
+    description: "Perfil de Cowbas no Hall dos Conquistadores, a comunidade que reconhece quem zera e completa jogos com conquistas.",
+    milestones: [
+      { icon: "🏆", title: "Participação no Hall", text: "Membro do Hall dos Conquistadores (edite este texto)." },
+      { icon: "🎮", title: "Marco de zeramento",   text: "Ex.: Hellfire (Mega Drive) zerado ao vivo." },
+      { icon: "⭐", title: "Mastery em destaque",  text: "Adicione aqui seus masteries mais marcantes." }
+    ]
+  },
+
+  /* ---------- Canal do YouTube e links úteis ---------- */
+  links: [
+    { icon: "▶", title: "Canal do YouTube", desc: "Cowbas® (@cowbas), vídeos novos toda semana.", url: "https://www.youtube.com/@cowbas" },
+    { icon: "🏆", title: "RetroAchievements", desc: "Perfil Cowbas.", url: "https://retroachievements.org/user/Cowbas" },
+    { icon: "🥇", title: "Hall dos Conquistadores", desc: "Perfil completo.", url: "https://halldosconquistadores.wpcomstaging.com/cowbas/" },
+    { icon: "🎙", title: "Comando de Voz", desc: "Página original do biolink.", url: "https://biolink.website/comandodevoz" },
+    { icon: "📘", title: "Facebook", desc: "Página no Facebook (ajuste o link).", url: "https://www.facebook.com/cowbas" }
+  ],
+
+  playlists: [
+    { icon: "🎮", title: "Gameplays RetroGames", desc: "Troque pelo link da sua playlist.", url: "https://www.youtube.com/@cowbas/playlists" },
+    { icon: "🛠", title: "Tutoriais", desc: "Troque pelo link da sua playlist.", url: "https://www.youtube.com/@cowbas/playlists" },
+    { icon: "🔴", title: "Lives", desc: "Transmissões ao vivo e gravadas.", url: "https://www.youtube.com/@cowbas/streams" }
+  ]
+};
