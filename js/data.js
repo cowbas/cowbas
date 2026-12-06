@@ -144,13 +144,6 @@ window.SITE_DATA = {
     "!desligarwebcam", "!fecharlive", "!pausa"
   ],
 
-  /* Link de referência/fallback para o Comando de Voz (biolink antigo) */
-  voiceFallback: {
-    label: "Acessar o Comando de Voz no biolink",
-    url: "https://biolink.website/comandodevoz",
-    note: "Se algo não aparecer aqui, a página original continua disponível:"
-  },
-
   /* ---------- RetroAchievements ---------- */
   retroachievements: {
     user: "Cowbas",
