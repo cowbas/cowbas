@@ -4,12 +4,45 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cowbas® | Hub Oficial</title>
-  <meta name="description" content="Central oficial do Cowbas®: comandos da live, comando de voz, RetroAchievements, Hall dos Conquistadores e canal do YouTube.">
+  <meta name="description" content="Central oficial do Cowbas®: comandos da live, vozes TTS, emoções, RetroAchievements, Hall dos Conquistadores e canal do YouTube.">
   <meta name="theme-color" content="#0d0f14">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Scrollbar limitando a visualização para 6 itens nas grades de Vozes e Emoções */
+    .scroll-6 {
+      max-height: 290px;
+      overflow-y: auto;
+      padding-right: 6px;
+      align-content: start;
+    }
+    @media (max-width: 900px) {
+      .scroll-6 {
+        max-height: 430px;
+      }
+    }
+    @media (max-width: 600px) {
+      .scroll-6 {
+        max-height: 850px;
+      }
+    }
+    .scroll-6::-webkit-scrollbar {
+      width: 8px;
+    }
+    .scroll-6::-webkit-scrollbar-track {
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: 999px;
+    }
+    .scroll-6::-webkit-scrollbar-thumb {
+      background: rgba(255, 255, 255, 0.2);
+      border-radius: 999px;
+    }
+    .scroll-6::-webkit-scrollbar-thumb:hover {
+      background: rgba(255, 255, 255, 0.35);
+    }
+  </style>
 </head>
 <body>
   <a class="skip" href="#comandos">Pular para o conteúdo</a>
@@ -22,8 +55,9 @@
         <a class="badge badge--off" id="liveBadge" href="https://www.youtube.com/@cowbas/live" target="_blank" rel="noopener noreferrer" aria-live="polite">● OFFLINE</a>
       </a>
       <nav class="nav" aria-label="Seções do site">
-        <a href="#comandos">Comandos &amp; Voz</a>
-        <a href="#vozes">Vozes &amp; Emoções</a>
+        <a href="#comandos">Comandos</a>
+        <a href="#vozes">Vozes</a>
+        <a href="#emocoes">Emoções</a>
         <a href="#retroachievements">RetroAchievements</a>
         <a href="#hall">Hall dos Conquistadores</a>
         <a href="#canal">Canal &amp; Links</a>
@@ -46,7 +80,7 @@
 
     <section class="section" id="comandos" aria-labelledby="h-comandos">
       <div class="container">
-        <h2 id="h-comandos"><span class="h-ico">⌨</span> Comandos da Live &amp; Economia</h2>
+        <h2 id="h-comandos"><span class="h-ico">⌨</span> Comandos da Live</h2>
         <p class="section__lead">Busque, filtre e clique em <strong>Copiar</strong> para usar o comando no chat.</p>
 
         <div class="toolbar">
@@ -60,8 +94,12 @@
         <p class="count" id="cmdCount" aria-live="polite"></p>
         <div class="grid grid--cmd" id="cmdGrid"></div>
         <p class="empty" id="cmdEmpty" hidden>Nenhum comando encontrado. Tente outro termo.</p>
+      </div>
+    </section>
 
-        <h3 class="subhead" id="vozes">🎙 Vozes disponíveis (TTS)</h3>
+    <section class="section section--alt" id="vozes" aria-labelledby="h-vozes">
+      <div class="container">
+        <h2 id="h-vozes"><span class="h-ico">🎙</span> Vozes disponíveis (TTS)</h2>
         <p class="section__lead">Digite <code>!nome_da_voz sua mensagem</code> no chat para falar com a voz escolhida.</p>
 
         <div class="toolbar">
@@ -72,14 +110,28 @@
         </div>
 
         <p class="count" id="voiceCount" aria-live="polite"></p>
-        <div class="grid grid--cmd" id="voiceGrid"></div>
+        <div class="grid grid--cmd scroll-6" id="voiceGrid"></div>
         <p class="empty" id="voiceEmpty" hidden>Nenhuma voz encontrada. Tente outro nome.</p>
 
-        <h3 class="subhead" id="emocoes">🎭 Emoções de Voz</h3>
-        <p class="section__lead">Combine uma emoção com a voz para mudar o tom da fala (ex.: <code>!cowbas animado hoje é dia de vitória!</code>).</p>
-        <div class="grid grid--cmd" id="emotionGrid"></div>
-
         <aside class="fallback" id="voiceFallback"></aside>
+      </div>
+    </section>
+
+    <section class="section" id="emocoes" aria-labelledby="h-emocoes">
+      <div class="container">
+        <h2 id="h-emocoes"><span class="h-ico">🎭</span> Emoções de Voz</h2>
+        <p class="section__lead">Combine uma emoção com a voz para mudar o tom da fala (ex.: <code>!cowbas animado hoje é dia de vitória!</code>).</p>
+
+        <div class="toolbar">
+          <label class="search" for="emotionSearch">
+            <span class="sr-only">Buscar emoção</span>
+            <input id="emotionSearch" type="search" placeholder="Buscar emoção, estilo ou exemplo (ex.: animado, raivoso, troll)…" autocomplete="off">
+          </label>
+        </div>
+
+        <p class="count" id="emotionCount" aria-live="polite"></p>
+        <div class="grid grid--cmd scroll-6" id="emotionGrid"></div>
+        <p class="empty" id="emotionEmpty" hidden>Nenhuma emoção encontrada. Tente outro termo.</p>
       </div>
     </section>
 
