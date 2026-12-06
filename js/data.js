@@ -54,12 +54,10 @@ window.SITE_DATA = {
     ]
   },
 
-  /* ---------- Comandos da live e comando de voz ---------- */
+  /* ---------- Comandos da live ---------- */
   categories: [
     { id: "todos",     label: "Todos" },
-    { id: "voz",       label: "Comando de Voz" },
     { id: "minigames", label: "Economia / Minigames" },
-    { id: "chat",      label: "Interação / Chat" },
     { id: "info",      label: "Info / Canal" }
   ],
 
@@ -93,17 +91,12 @@ window.SITE_DATA = {
   ],
 
   commands: [
-    { id: "voz-personagem",  command: "!<voz> texto",               desc: "Faz o personagem escolhido falar sua mensagem na live (ex.: !goku oi chat).", category: "voz" },
-    { id: "voz-emocao",      command: "!cowbas animado texto",      desc: "Fala o texto aplicando uma emoção (ex.: animado, raivoso, narrador, troll).", category: "voz" },
-    { id: "mg-tigrinho",     command: "!tigrinho 500",              desc: "Sistema de apostas: informe o valor em seguida (ex.: !tigrinho 500). Máximo permitido: 25k.", category: "minigames" },
-    { id: "mg-roubar",       command: "!roubar",                    desc: "Tenta roubar moedas de outro participante no chat.", category: "minigames" },
-    { id: "mg-seguranca",    command: "!segurança",                 desc: "Ativa proteção contra tentativas de roubo no chat.", category: "minigames" },
-    { id: "mg-enviar",       command: "!enviar @pessoa $quantidade", desc: "Transfere moedas para outra pessoa do chat (ex.: !enviar @cowbas 100).", category: "minigames" },
-    { id: "chat-sorteio",    command: "!sorteio",                   desc: "Entra no sorteio ativo da live.", category: "chat" },
-    { id: "chat-jogo",       command: "!jogo",                      desc: "Mostra qual jogo está rolando agora.", category: "chat" },
-    { id: "info-ra",         command: "!ra",                        desc: "Mostra o link do perfil no RetroAchievements.", category: "info" },
-    { id: "info-hall",       command: "!hall",                      desc: "Mostra o link do Hall dos Conquistadores.", category: "info" },
-    { id: "info-canal",      command: "!canal",                     desc: "Link do canal e das redes sociais.", category: "info" }
+    { id: "mg-tigrinho",  command: "!tigrinho 500",              desc: "Sistema de apostas: informe o valor em seguida (ex.: !tigrinho 500). Máximo permitido: 25k.", category: "minigames" },
+    { id: "mg-roubar",    command: "!roubar",                    desc: "Tenta roubar moedas de outro participante no chat.", category: "minigames" },
+    { id: "mg-seguranca", command: "!segurança",                 desc: "Ativa proteção contra tentativas de roubo no chat.", category: "minigames" },
+    { id: "mg-enviar",    command: "!enviar @pessoa $quantidade", desc: "Transfere moedas para outra pessoa do chat (ex.: !enviar @cowbas 100).", category: "minigames" },
+    { id: "info-ra",      command: "!ra",                        desc: "Mostra o link do perfil no RetroAchievements.", category: "info" },
+    { id: "info-hall",    command: "!hall",                      desc: "Mostra o link do Hall dos Conquistadores.", category: "info" }
   ],
 
   /* Link de referência/fallback para o Comando de Voz (biolink antigo) */
