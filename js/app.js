@@ -204,7 +204,8 @@
 
   function renderRA() {
     var ra = D.retroachievements;
-    $('raWrap').textContent = '';$('raGames').textContent = '';
+    $('raWrap').textContent = '';
+    $('raGames').textContent = '';
     var avatar = el('div', { class: 'avatar', 'aria-hidden': 'true' }, ra.avatar ? [el('img', { src: ra.avatar, alt: '', loading: 'lazy' })] : [ra.user.charAt(0).toUpperCase()]);
 
     function kpi(v, l) { return el('div', { class: 'kpi' }, [el('strong', { text: v }), el('span', { text: l })]); }
@@ -338,4 +339,7 @@
     voiceInput.addEventListener('input', function (e) {
       clearTimeout(voiceTimer);
       var v = e.target.value;
-      voiceTimer = setTimeout(function () { state.voiceQuery = v; render
+      voiceTimer = setTimeout(function () { state.voiceQuery = v; renderVoices(); }, 80);
+    });
+  }
+})();
