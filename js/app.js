@@ -46,7 +46,7 @@
   }
 
   /* ---------- Comandos ---------- */
-  var state = { query: '', category: 'todos', voiceQuery: '' };
+  var state = { query: '', category: 'todos', voiceQuery: '', emotionQuery: '' };
   var catLabel = {};
   D.categories.forEach(function (c) { catLabel[c.id] = c.label; });
 
@@ -152,7 +152,13 @@
     var grid = $('emotionGrid');
     if (!grid) return;
     grid.textContent = '';
-    (D.ttsEmotions || []).forEach(function (em) {
+    var q = normalize(state.emotionQuery);
+    var emotions = (D.ttsEmotions || []).filter(function (em) {
+      var hay = normalize(em.id + ' ' + em.style + ' ' + em.example);
+      return !q || hay.indexOf(q) !== -1;
+    });
+
+    emotions.forEach(function (em) {
       var prefix = '!cowbas ' + em.id;
       var btn = el('button', { type: 'button', class: 'btn btn--sm', 'aria-label': 'Copiar emoção ' + em.id, text: 'Copiar' });
       btn.addEventListener('click', function () { copyText(prefix + ' ', btn); });
@@ -162,6 +168,11 @@
         el('div', { class: 'cmd__foot' }, [el('span', { class: 'tag tag--voz', text: 'Emoção' })])
       ]));
     });
+
+    var countEl = $('emotionCount');
+    if (countEl) countEl.textContent = emotions.length + (emotions.length === 1 ? ' emoção disponível' : ' emoções disponíveis');
+    var emptyEl = $('emotionEmpty');
+    if (emptyEl) emptyEl.hidden = emotions.length !== 0;
   }
 
   function renderFallback() {
@@ -172,7 +183,6 @@
   }
 
   /* ---------- RetroAchievements ---------- */
-  /* Status da live (vem de data/status.json, gerado pelo GitHub Actions) */
   function renderLive(live) {
     var b = $('liveBadge');
     var on = !!(live && live.isLive);
@@ -340,6 +350,16 @@
       clearTimeout(voiceTimer);
       var v = e.target.value;
       voiceTimer = setTimeout(function () { state.voiceQuery = v; renderVoices(); }, 80);
+    });
+  }
+
+  var emotionTimer;
+  var emotionInput = $('emotionSearch');
+  if (emotionInput) {
+    emotionInput.addEventListener('input', function (e) {
+      clearTimeout(emotionTimer);
+      var v = e.target.value;
+      emotionTimer = setTimeout(function () { state.emotionQuery = v; renderEmotions(); }, 80);
     });
   }
 })();
