@@ -462,7 +462,6 @@
   renderBrandLogo();
   renderHero();
   renderFilters();
-  renderFallback();
   renderCommands();
   renderBasicCommands();
   renderVoiceCommands();
