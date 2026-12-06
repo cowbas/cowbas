@@ -44,6 +44,7 @@ window.SITE_DATA = {
   profile: {
     name: "Cowbas®",
     handle: "@cowbas",
+    avatar: "", // Cole aqui a URL da foto/thumbnail do canal @cowbas (ex.: "https://yt3.googleusercontent.com/..." ou "img/cowbas.jpg")
     subtitle: "RetroGaming, tutoriais e caça às conquistas. Central oficial com comandos da live, RetroAchievements e Hall dos Conquistadores.",
     isLive: false,
     stats: [
