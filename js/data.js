@@ -44,7 +44,7 @@ window.SITE_DATA = {
   profile: {
     name: "Cowbas®",
     handle: "@cowbas",
-    // Altere este caminho/URL quando quiser trocar o thumbnail do brand futuramente:
+    // Altere este caminho/URL quando quiser trocar o thumbnail do brand e o ícone (.ico/imagem) futuramente:
     avatar: "assets/Logo Cowbas.jpg",
     subtitle: "RetroGaming, tutoriais e caça às conquistas. Central oficial com comandos da live, RetroAchievements e Hall dos Conquistadores.",
     isLive: false,
@@ -99,6 +99,49 @@ window.SITE_DATA = {
     { id: "mg-enviar",    command: "!enviar @pessoa $quantidade", desc: "Transfere moedas para outra pessoa do chat (ex.: !enviar @cowbas 100).", category: "minigames" },
     { id: "info-ra",      command: "!ra",                        desc: "Mostra o link do perfil no RetroAchievements.", category: "info" },
     { id: "info-hall",    command: "!hall",                      desc: "Mostra o link do Hall dos Conquistadores.", category: "info" }
+  ],
+
+  /* ---------- Comandos Básicos ---------- */
+  basicCommands: [
+    "!verfichas", "!voz", "!site", "!voz1", "!audio1", "!voz2", "!audio2",
+    "!filtro", "!filtros", "!comandos", "!memes", "!pc", "!setup", "!config",
+    "!discord", "!eu", "!doar", "!insta", "!parceria", "!pix", "!rank",
+    "!remoteplay", "!tiposrank", "!toprank", "!topfichas"
+  ],
+
+  /* ---------- Comandos de Voz ---------- */
+  voiceCommands: [
+    "!acabou", "!among", "!choranao", "!derrotado", "!dislike", "!elefezdenovo",
+    "!eopix", "!fodao", "!homembom", "!impossivel", "!kikorisada", "!nervosinha",
+    "!pancada", "!spiderman", "!tiringa", "!tofoda", "!uepa", "!umamaquina",
+    "!vaomatar", "!beberisada", "!burro", "!chavesrisada", "!despedida",
+    "!egalera", "!esseeotaldomula", "!filhodeoitocentos", "!filmepele",
+    "!idiota", "!ifudeu", "!morrer", "!muitoburro", "!mula", "!putaria",
+    "!tecnologia", "!xaropinho", "!acordafdp", "!fdp", "!fodase",
+    "!tataoengracado", "!bebado", "!nervoso"
+  ],
+
+  /* ---------- Memes ---------- */
+  memeCommands: [
+    "!charlene", "!salveamigo", "!otario", "!palavraoae", "!limiteburro",
+    "!faseimpossivel", "!respeitaae", "!amigo", "!amostradinho", "!bonitao",
+    "!burro", "!fazol", "!idiotas", "!mentira", "!mula", "!ninguemvaiacreditar",
+    "!palavrao", "!vergonha"
+  ],
+
+  /* ---------- Filtros de Webcam ---------- */
+  filterCommands: [
+    "!dançagatinho", "!farmaraura", "!pitbixa", "!capeta", "!lulinha",
+    "!careca", "!superman", "!capitaoamerica", "!homemdeferro", "!ag",
+    "!harrypotter", "!spider", "!jason", "!coringa", "!bigodao",
+    "!caradecowboy", "!cartoon", "!fucinho", "!las", "!mascarabatman",
+    "!oculosestiloso", "!oculosfodao", "!pestenegra", "!sembarba", "!sid",
+    "!triste"
+  ],
+
+  /* ---------- Comandos exclusivos para moderadores ---------- */
+  modCommands: [
+    "!desligarwebcam", "!fecharlive", "!pausa"
   ],
 
   /* Link de referência/fallback para o Comando de Voz (biolink antigo) */
