@@ -1,7 +1,7 @@
 import { readFile, writeFile, mkdir } from 'node.fs/promises';
 
 const RA_USER = process.env.RA_USER;
-const RA_USER = process.env.RA_API_KEY;
+const RA_KEY = process.env.RA_API_KEY;
 const YT_HANDLE = process.env.YT_HANDLE;
 const OUT = 'data/status.json';
 const RA_BASE = 'https://retroachievements.org/API';
