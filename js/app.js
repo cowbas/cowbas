@@ -84,7 +84,6 @@
     actions.appendChild(extLink(D.links[0].url, 'btn btn--primary', ['▶ YouTube']));
     actions.appendChild(extLink(D.retroachievements.url, 'btn', ['🏆 RetroAchievements']));
     actions.appendChild(extLink(D.hall.url, 'btn', ['🥇 Hall dos Conquistadores']));
-    actions.appendChild(extLink(D.voiceFallback.url, 'btn', ['🎙 Comando de Voz']));
 
     var stats = $('heroStats');
     D.profile.stats.forEach(function (s) {
@@ -332,13 +331,6 @@
     if (countEl) countEl.textContent = emotions.length + (emotions.length === 1 ? ' emoção disponível' : ' emoções disponíveis');
     var emptyEl = $('emotionEmpty');
     if (emptyEl) emptyEl.hidden = emotions.length !== 0;
-  }
-
-  function renderFallback() {
-    var f = D.voiceFallback;
-    var box = $('voiceFallback');
-    box.appendChild(document.createTextNode(f.note + ' '));
-    box.appendChild(extLink(f.url, '', [f.label]));
   }
 
   /* ---------- RetroAchievements ---------- */
