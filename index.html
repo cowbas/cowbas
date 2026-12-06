@@ -23,6 +23,7 @@
       </a>
       <nav class="nav" aria-label="Seções do site">
         <a href="#comandos">Comandos &amp; Voz</a>
+        <a href="#vozes">Vozes &amp; Emoções</a>
         <a href="#retroachievements">RetroAchievements</a>
         <a href="#hall">Hall dos Conquistadores</a>
         <a href="#canal">Canal &amp; Links</a>
@@ -45,7 +46,7 @@
 
     <section class="section" id="comandos" aria-labelledby="h-comandos">
       <div class="container">
-        <h2 id="h-comandos"><span class="h-ico">⌨</span> Comandos da Live &amp; Comando de Voz</h2>
+        <h2 id="h-comandos"><span class="h-ico">⌨</span> Comandos da Live &amp; Economia</h2>
         <p class="section__lead">Busque, filtre e clique em <strong>Copiar</strong> para usar o comando no chat.</p>
 
         <div class="toolbar">
@@ -59,6 +60,24 @@
         <p class="count" id="cmdCount" aria-live="polite"></p>
         <div class="grid grid--cmd" id="cmdGrid"></div>
         <p class="empty" id="cmdEmpty" hidden>Nenhum comando encontrado. Tente outro termo.</p>
+
+        <h3 class="subhead" id="vozes">🎙 Vozes disponíveis (TTS)</h3>
+        <p class="section__lead">Digite <code>!nome_da_voz sua mensagem</code> no chat para falar com a voz escolhida.</p>
+
+        <div class="toolbar">
+          <label class="search" for="voiceSearch">
+            <span class="sr-only">Buscar voz de TTS</span>
+            <input id="voiceSearch" type="search" placeholder="Buscar personagem ou voz (ex.: goku, chaves, silvio)…" autocomplete="off">
+          </label>
+        </div>
+
+        <p class="count" id="voiceCount" aria-live="polite"></p>
+        <div class="grid grid--cmd" id="voiceGrid"></div>
+        <p class="empty" id="voiceEmpty" hidden>Nenhuma voz encontrada. Tente outro nome.</p>
+
+        <h3 class="subhead" id="emocoes">🎭 Emoções de Voz</h3>
+        <p class="section__lead">Combine uma emoção com a voz para mudar o tom da fala (ex.: <code>!cowbas animado hoje é dia de vitória!</code>).</p>
+        <div class="grid grid--cmd" id="emotionGrid"></div>
 
         <aside class="fallback" id="voiceFallback"></aside>
       </div>
