@@ -25,6 +25,8 @@ jobs:
       - name: Buscar dados (RetroAchievements + Youtube)
         env:
           RA_API_KEY: ${{ secrets.RA_API_KEY }}
+          RA_USER: ${{ secrets.RA_USER }}
+          YT_HANDLE: ${{ secrets.YT_HANDLE }}
         run: node scripts/update-status.mjs
 
       - name: Commit se mudou
