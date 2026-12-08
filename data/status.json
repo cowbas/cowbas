@@ -1,18 +1,29 @@
 {
-  "updatedAt": "2026-12-08T02:51:19.885Z",
+  "updatedAt": "2026-12-08T14:02:30.060Z",
   "live": {
     "isLive": false,
     "videoUrl": "",
-    "checkedAt": "2026-12-08T02:51:19.300Z"
+    "checkedAt": "2026-12-08T14:02:29.697Z"
   },
   "ra": {
-    "points": "10.379",
+    "points": "10.387",
     "softcorePoints": "0",
-    "truePoints": "68.660",
+    "truePoints": "68.741",
     "avatar": "https://media.retroachievements.org/UserPic/cowbas.png",
     "mastered": "48",
     "beaten": "4",
     "recentGames": [
+      {
+        "id": 2279,
+        "title": "Bonk's Adventure",
+        "console": "PC Engine/TurboGrafx-16",
+        "cover": "https://media.retroachievements.org/Images/052489.png",
+        "achievements": 48,
+        "unlocked": 11,
+        "points": 60,
+        "lastPlayed": "2026-12-08 14:01:47",
+        "url": "https://retroachievements.org/game/2279"
+      },
       {
         "id": 253,
         "title": "Super Mario All-Stars",
@@ -23,17 +34,6 @@
         "points": 147,
         "lastPlayed": "2026-12-05 09:14:37",
         "url": "https://retroachievements.org/game/253"
-      },
-      {
-        "id": 2279,
-        "title": "Bonk's Adventure",
-        "console": "PC Engine/TurboGrafx-16",
-        "cover": "https://media.retroachievements.org/Images/052489.png",
-        "achievements": 48,
-        "unlocked": 9,
-        "points": 52,
-        "lastPlayed": "2026-12-01 19:55:28",
-        "url": "https://retroachievements.org/game/2279"
       },
       {
         "id": 222,
