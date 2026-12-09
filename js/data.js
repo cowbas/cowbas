@@ -107,10 +107,23 @@ window.SITE_DATA = {
   /* ---------- Comandos Básicos ---------- */
 
 basicCommands: [
-
-"!fichas", "!filtro", "!memes", "!pc", "!setup", "!config",
-"!discord", "!eu", "!doar", "!insta", "!parceria", "!pix", "!rank",
-"!remoteplay", "!tiposrank", "!toprank", "!topfichas"
+   { id: "bc-fichas",  command: "!fichas",              desc: "Digite !fichas no chat." },
+   { id: "bc-filtro",  command: "!filtro",              desc: "Digite !filtro no chat." },
+   { id: "bc-memes",  command: "!memes",              desc: "Digite !memes no chat." },
+   { id: "bc-pc",  command: "!pc",              desc: "Digite !pc no chat." },
+   { id: "bc-setup",  command: "!setup",              desc: "Digite !setup no chat." },
+   { id: "bc-config",  command: "!config",              desc: "Digite !config no chat." },
+   { id: "bc-discord",  command: "!discord",              desc: "Digite !discord no chat." },
+   { id: "bc-eu",  command: "!eu",              desc: "Digite !eu no chat." },
+   { id: "bc-doar",  command: "!doar",              desc: "Digite !doar no chat." },
+   { id: "bc-insta",  command: "!insta",              desc: "Digite !insta no chat." },
+   { id: "bc-parceria",  command: "!parceria",              desc: "Digite !parceria no chat." },
+   { id: "bc-pix",  command: "!pix",              desc: "Digite !pix no chat." },
+   { id: "bc-rank",  command: "!rank",              desc: "Digite !rank no chat." },
+   { id: "bc-remoteplay",  command: "!remoteplay",              desc: "Digite !remoteplay no chat." },
+   { id: "bc-tiposrank",  command: "!tiposrank",              desc: "Digite !tiposrank no chat." },
+   { id: "bc-toprank",  command: "!toprank",              desc: "Digite !toprank no chat." },
+   { id: "bc-topfichas",  command: "!topfichas",              desc: "Digite !topfichas no chat." }
 ],
 
   /* ---------- Comandos de Voz ---------- */
