@@ -105,7 +105,9 @@ window.SITE_DATA = {
   ],
 
   /* ---------- Comandos Básicos ---------- */
- basicCommandsList: [
+ basicCommands: [
+    { command: "!fichas", desc: "Ver Fichas no canal." },
+    { command: "!fichasgratis", desc: "Recebe 100 fichas por live." },
     { command: "!pc", desc: "Mostra as especificações do PC." },
     { command: "!setup", desc: "Detalhes dos periféricos e equipamentos do setup." },
     { command: "!config", desc: "Informações de configurações de jogo ou transmissão." },
