@@ -105,15 +105,23 @@ window.SITE_DATA = {
   ],
 
   /* ---------- Comandos Básicos ---------- */
-  basicCommandsList: [
-    { command: "!fichas", desc: "Verificar suas fichas." }, 
-    { command: "!fichasgratis", desc: "Recolhe 100 fichas por live." },
-    { command: "!spy", desc: "Espiona quantidade de fichas de Alguém do chat." },
+ basicCommandsList: [
+    { command: "!verfichas", desc: "Consulta seu saldo atual de fichas na live." },
+    { command: "!voz", desc: "Mostra como funciona o sistema de voz (TTS) no chat." },
+    { command: "!site", desc: "Envia o link da central oficial do canal." },
+    { command: "!voz1", desc: "Ativa ou consulta a configuração da voz 1." },
+    { command: "!audio1", desc: "Reproduz ou informa sobre o áudio 1." },
+    { command: "!voz2", desc: "Ativa ou consulta a configuração da voz 2." },
+    { command: "!audio2", desc: "Reproduz ou informa sobre o áudio 2." },
+    { command: "!filtro", desc: "Explica como usar filtros na webcam." },
+    { command: "!filtros", desc: "Lista os filtros disponíveis para a webcam." },
+    { command: "!comandos", desc: "Mostra a lista geral de comandos da live." },
+    { command: "!memes", desc: "Exibe os comandos de memes disponíveis." },
     { command: "!pc", desc: "Mostra as especificações do PC." },
     { command: "!setup", desc: "Detalhes dos periféricos e equipamentos do setup." },
     { command: "!config", desc: "Informações de configurações de jogo ou transmissão." },
     { command: "!discord", desc: "Envia o convite do servidor no Discord." },
-    { command: "!eu", desc: "Exibe informações do seu canal na live." },
+    { command: "!eu", desc: "Exibe informações do seu perfil/usuário na live." },
     { command: "!doar", desc: "Mostra como apoiar ou fazer doações para o canal." },
     { command: "!insta", desc: "Envia o link do perfil no Instagram." },
     { command: "!parceria", desc: "Informações sobre parcerias e contato." },
