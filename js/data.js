@@ -97,9 +97,9 @@ window.SITE_DATA = {
 
   commands: [
     { id: "mg-tigrinho",  command: "!tigrinho 500",              desc: "Sistema de apostas: informe o valor em seguida (ex.: !tigrinho 500). Máximo permitido: 25k.", category: "minigames" },
-    { id: "mg-roubar",    command: "!roubar @pessoa",                    desc: "Tenta roubar fichas de outro participante no chat.", category: "minigames" },
+    { id: "mg-roubar",    command: "!roubar @pessoa",            desc: "Tenta roubar fichas de outro participante no chat.", category: "minigames" },
     { id: "mg-seguranca", command: "!segurança",                 desc: "Ativa proteção contra tentativas de roubo no chat. Custo 10k Fichas.", category: "minigames" },
-    { id: "mg-enviar",    command: "!enviar @pessoa $valor", desc: "Transfere fichas  para outra pessoa do chat (ex.: !enviar @cowbas 100).", category: "minigames" },
+    { id: "mg-enviar",    command: "!enviar @pessoa $quantidade",desc: "Transfere fichas para outra pessoa do chat (ex.: !enviar @cowbas 100).", category: "minigames" },
     { id: "info-ra",      command: "!ra",                        desc: "Mostra o link do perfil no RetroAchievements.", category: "info" },
     { id: "info-hall",    command: "!hall",                      desc: "Mostra o link do Hall dos Conquistadores.", category: "info" }
   ],
