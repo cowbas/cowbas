@@ -97,18 +97,18 @@ window.SITE_DATA = {
 
   commands: [
     { id: "mg-tigrinho",  command: "!tigrinho 500",              desc: "Sistema de apostas: informe o valor em seguida (ex.: !tigrinho 500). Máximo permitido: 25k.", category: "minigames" },
-    { id: "mg-roubar",    command: "!roubar @pessoa",                    desc: "Tenta roubar moedas de outro participante no chat.", category: "minigames" },
+    { id: "mg-roubar",    command: "!roubar @pessoa",                    desc: "Tenta roubar fichas de outro participante no chat.", category: "minigames" },
     { id: "mg-seguranca", command: "!segurança",                 desc: "Ativa proteção contra tentativas de roubo no chat. Custo 10k Fichas.", category: "minigames" },
-    { id: "mg-enviar",    command: "!enviar @pessoa valor", desc: "Transfere moedas para outra pessoa do chat (ex.: !enviar @cowbas 100).", category: "minigames" },
-    { id: "info-spy",      command: "!spy @pessoa" ,              desc: "Espionar fichas de um usuário específico. Custo 5k Fichas", category: "info" },
-    { id: "info-fichasgratis",      command: "!fichasgratis",              desc: "Recolhe 100 Fichas Gratis por Live.", category: "info" },
-    { id: "info-verfichas",      command: "!fichasgratis",              desc: "Ver Suas Fichas .", category: "info" },
+    { id: "mg-enviar",    command: "!enviar @pessoa valor", desc: "Transfere fichas  para outra pessoa do chat (ex.: !enviar @cowbas 100).", category: "minigames" },
     { id: "info-ra",      command: "!ra",                        desc: "Mostra o link do perfil no RetroAchievements.", category: "info" },
     { id: "info-hall",    command: "!hall",                      desc: "Mostra o link do Hall dos Conquistadores.", category: "info" }
   ],
 
   /* ---------- Comandos Básicos ---------- */
   basicCommandsList: [
+    { command: "!fichas", desc: "Verificar suas fichas." }, 
+    { command: "!fichasgratis", desc: "Recolhe 100 fichas por live." },
+    { command: "!spy", desc: "Espiona quantidade de fichas de Alguém do chat." },
     { command: "!pc", desc: "Mostra as especificações do PC." },
     { command: "!setup", desc: "Detalhes dos periféricos e equipamentos do setup." },
     { command: "!config", desc: "Informações de configurações de jogo ou transmissão." },
