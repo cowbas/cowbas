@@ -105,24 +105,13 @@ window.SITE_DATA = {
   ],
 
   /* ---------- Comandos Básicos ---------- */
- basicCommands: [
-    { command: "!fichas", desc: "Ver Fichas no canal." },
-    { command: "!fichasgratis", desc: "Recebe 100 fichas por live." },
-    { command: "!pc", desc: "Mostra as especificações do PC." },
-    { command: "!setup", desc: "Detalhes dos periféricos e equipamentos do setup." },
-    { command: "!config", desc: "Informações de configurações de jogo ou transmissão." },
-    { command: "!discord", desc: "Envia o convite do servidor no Discord." },
-    { command: "!eu", desc: "Exibe informações do seu perfil/usuário na live." },
-    { command: "!doar", desc: "Mostra como apoiar ou fazer doações para o canal." },
-    { command: "!insta", desc: "Envia o link do perfil no Instagram." },
-    { command: "!parceria", desc: "Informações sobre parcerias e contato." },
-    { command: "!pix", desc: "Exibe a chave/instruções para apoiar via Pix." },
-    { command: "!rank", desc: "Mostra a sua posição atual no ranking." },
-    { command: "!remoteplay", desc: "Explica como funciona o Remote Play." },
-    { command: "!tiposrank", desc: "Lista os diferentes tipos de ranking da live." },
-    { command: "!toprank", desc: "Mostra os primeiros colocados do ranking." },
-    { command: "!topfichas", desc: "Exibe quem tem mais fichas no momento." }
-  ],
+basicCommands: [
+"!verfichas", "!voz", "!site", "!voz1", "!audio1", "!voz2", "!audio2",
+"!filtro", "!filtros", "!comandos", "!memes", "!pc", "!setup", "!config",
+"!discord", "!eu", "!doar", "!insta", "!parceria", "!pix", "!rank",
+"!remoteplay", "!tiposrank", "!toprank", "!topfichas"
+
+],
 
   /* ---------- Comandos de Voz ---------- */
   voiceCommands: [
