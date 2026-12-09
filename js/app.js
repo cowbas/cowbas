@@ -177,31 +177,43 @@
   }
 
   function renderSimpleCommandSection(opts) {
-    var grid = $(opts.gridId);
-    if (!grid) return;
-    grid.textContent = '';
-    var q = normalize(opts.query);
-    var items = (opts.items || []).filter(function (cmd) {
-      return !q || normalize(cmd).indexOf(q) !== -1;
-    });
-
-    items.forEach(function (cmd) {
-      var btn = el('button', { type: 'button', class: 'btn btn--sm', 'aria-label': 'Copiar comando ' + cmd, text: 'Copiar' });
-      btn.addEventListener('click', function () { copyText(cmd, btn); });
-      grid.appendChild(el('article', { class: 'card cmd' }, [
-        el('div', { class: 'cmd__head' }, [el('code', { class: 'cmd__code', text: cmd }), btn]),
-        el('p', { class: 'cmd__desc', text: opts.descBuilder(cmd) }),
-        el('div', { class: 'cmd__foot' }, [el('span', { class: 'tag ' + opts.tagClass, text: opts.tagText })])
-      ]));
-    });
-
-    var countEl = $(opts.countId);
-    if (countEl) {
-      countEl.textContent = items.length + (items.length === 1 ? ' ' + opts.singular : ' ' + opts.plural);
-    }
-    var emptyEl = $(opts.emptyId);
-    if (emptyEl) emptyEl.hidden = items.length !== 0;
-  }
+     var grid = $(opts.gridId);
+     if (!grid) return;
+     grid.textContent = '';
+     var q = normalize(opts.query);
+   
+     /* Aceita string ("!pix") ou objeto ({ command, desc }) */
+     function toItem(raw) {
+       if (raw && typeof raw === 'object') {
+         return {
+           command: raw.command,
+           desc: raw.desc || opts.descBuilder(raw.command)
+         };
+       }
+       return { command: raw, desc: opts.descBuilder(raw) };
+     }
+   
+     var items = (opts.items || []).map(toItem).filter(function (it) {
+       return !q || normalize(it.command + ' ' + it.desc).indexOf(q) !== -1;
+     });
+   
+     items.forEach(function (it) {
+       var btn = el('button', { type: 'button', class: 'btn btn--sm', 'aria-label': 'Copiar comando ' + it.command, text: 'Copiar' });
+       btn.addEventListener('click', function () { copyText(it.command, btn); });
+       grid.appendChild(el('article', { class: 'card cmd' }, [
+         el('div', { class: 'cmd__head' }, [el('code', { class: 'cmd__code', text: it.command }), btn]),
+         el('p', { class: 'cmd__desc', text: it.desc }),
+         el('div', { class: 'cmd__foot' }, [el('span', { class: 'tag ' + opts.tagClass, text: opts.tagText })])
+       ]));
+     });
+   
+     var countEl = $(opts.countId);
+     if (countEl) {
+       countEl.textContent = items.length + (items.length === 1 ? ' ' + opts.singular : ' ' + opts.plural);
+     }
+     var emptyEl = $(opts.emptyId);
+     if (emptyEl) emptyEl.hidden = items.length !== 0;
+   }
 
   function renderBasicCommands() {
     renderSimpleCommandSection({
