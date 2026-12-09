@@ -97,19 +97,32 @@ window.SITE_DATA = {
 
   commands: [
     { id: "mg-tigrinho",  command: "!tigrinho 500",              desc: "Sistema de apostas: informe o valor em seguida (ex.: !tigrinho 500). Máximo permitido: 25k.", category: "minigames" },
-    { id: "mg-roubar",    command: "!roubar",                    desc: "Tenta roubar moedas de outro participante no chat.", category: "minigames" },
+    { id: "mg-roubar",    command: "!roubar @pessoa",                    desc: "Tenta roubar moedas de outro participante no chat.", category: "minigames" },
     { id: "mg-seguranca", command: "!segurança",                 desc: "Ativa proteção contra tentativas de roubo no chat.", category: "minigames" },
     { id: "mg-enviar",    command: "!enviar @pessoa $quantidade", desc: "Transfere moedas para outra pessoa do chat (ex.: !enviar @cowbas 100).", category: "minigames" },
+    { id: "info-spy",      command: "!spy @pessoa",              desc: "Espionar fichas de um usuário específico.", category: "info" },
+    { id: "info-fichasgratis",      command: "!fichasgratis",              desc: "Recolhe 100 Fichas Gratis por Live.", category: "info" },
+    { id: "info-verfichas",      command: "!fichasgratis",              desc: "Ver Suas Fichas .", category: "info" },
     { id: "info-ra",      command: "!ra",                        desc: "Mostra o link do perfil no RetroAchievements.", category: "info" },
     { id: "info-hall",    command: "!hall",                      desc: "Mostra o link do Hall dos Conquistadores.", category: "info" }
   ],
 
   /* ---------- Comandos Básicos ---------- */
-  basicCommands: [
-    "!verfichas", "!voz", "!site", "!voz1", "!audio1", "!voz2", "!audio2",
-    "!filtro", "!filtros", "!comandos", "!memes", "!pc", "!setup", "!config",
-    "!discord", "!eu", "!doar", "!insta", "!parceria", "!pix", "!rank",
-    "!remoteplay", "!tiposrank", "!toprank", "!topfichas"
+  basicCommandsList: [
+    { command: "!pc", desc: "Mostra as especificações do PC." },
+    { command: "!setup", desc: "Detalhes dos periféricos e equipamentos do setup." },
+    { command: "!config", desc: "Informações de configurações de jogo ou transmissão." },
+    { command: "!discord", desc: "Envia o convite do servidor no Discord." },
+    { command: "!eu", desc: "Exibe informações do seu canal na live." },
+    { command: "!doar", desc: "Mostra como apoiar ou fazer doações para o canal." },
+    { command: "!insta", desc: "Envia o link do perfil no Instagram." },
+    { command: "!parceria", desc: "Informações sobre parcerias e contato." },
+    { command: "!pix", desc: "Exibe a chave/instruções para apoiar via Pix." },
+    { command: "!rank", desc: "Mostra a sua posição atual no ranking." },
+    { command: "!remoteplay", desc: "Explica como funciona o Remote Play." },
+    { command: "!tiposrank", desc: "Lista os diferentes tipos de ranking da live." },
+    { command: "!toprank", desc: "Mostra os primeiros colocados do ranking." },
+    { command: "!topfichas", desc: "Exibe quem tem mais fichas no momento." }
   ],
 
   /* ---------- Comandos de Voz ---------- */
