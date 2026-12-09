@@ -108,14 +108,9 @@ window.SITE_DATA = {
 
 basicCommands: [
 
-"!verfichas", "!voz", "!site", "!voz1", "!audio1", "!voz2", "!audio2",
-
-"!filtro", "!filtros", "!comandos", "!memes", "!pc", "!setup", "!config",
-
+"!fichas", "!filtro", "!memes", "!pc", "!setup", "!config",
 "!discord", "!eu", "!doar", "!insta", "!parceria", "!pix", "!rank",
-
 "!remoteplay", "!tiposrank", "!toprank", "!topfichas"
-
 ],
 
   /* ---------- Comandos de Voz ---------- */
