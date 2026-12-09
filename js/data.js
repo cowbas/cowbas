@@ -98,9 +98,9 @@ window.SITE_DATA = {
   commands: [
     { id: "mg-tigrinho",  command: "!tigrinho 500",              desc: "Sistema de apostas: informe o valor em seguida (ex.: !tigrinho 500). Máximo permitido: 25k.", category: "minigames" },
     { id: "mg-roubar",    command: "!roubar @pessoa",                    desc: "Tenta roubar moedas de outro participante no chat.", category: "minigames" },
-    { id: "mg-seguranca", command: "!segurança",                 desc: "Ativa proteção contra tentativas de roubo no chat.", category: "minigames" },
-    { id: "mg-enviar",    command: "!enviar @pessoa $quantidade", desc: "Transfere moedas para outra pessoa do chat (ex.: !enviar @cowbas 100).", category: "minigames" },
-    { id: "info-spy",      command: "!spy @pessoa",              desc: "Espionar fichas de um usuário específico.", category: "info" },
+    { id: "mg-seguranca", command: "!segurança",                 desc: "Ativa proteção contra tentativas de roubo no chat. Custo 10k Fichas.", category: "minigames" },
+    { id: "mg-enviar",    command: "!enviar @pessoa valor", desc: "Transfere moedas para outra pessoa do chat (ex.: !enviar @cowbas 100).", category: "minigames" },
+    { id: "info-spy",      command: "!spy @pessoa" ,              desc: "Espionar fichas de um usuário específico. Custo 5k Fichas", category: "info" },
     { id: "info-fichasgratis",      command: "!fichasgratis",              desc: "Recolhe 100 Fichas Gratis por Live.", category: "info" },
     { id: "info-verfichas",      command: "!fichasgratis",              desc: "Ver Suas Fichas .", category: "info" },
     { id: "info-ra",      command: "!ra",                        desc: "Mostra o link do perfil no RetroAchievements.", category: "info" },
