@@ -35,7 +35,8 @@ const TTS_VOICES_LIST = [
   "tsunade", "twilight", "vegeta", "velma", "vinheteiro", "vozgrossa", "waldo",
   "waldo2", "walterwhite", "willsmith", "youtube", "yugi", "zabuza", "zacarias",
   "zejacare", "zerotwo", "ziggs", "aquino", "bart", "seubarriga", "ken",
-  "cowbas", "alexa", "rod"
+  "cowbas", "alexa", "rod", "nico", "kontrole", "thyrops", "zerei", "klim", "james",
+  "luiz", "gori", "blum", "tche"
 ];
 
 window.SITE_DATA = {
