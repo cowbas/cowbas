@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-08T16:43:29.488Z",
+  "updatedAt": "2026-12-09T01:13:41.086Z",
   "live": {
     "isLive": false,
     "videoUrl": "",
-    "checkedAt": "2026-12-08T16:43:29.229Z"
+    "checkedAt": "2026-12-09T01:13:40.014Z"
   },
   "ra": {
-    "points": "10.407",
+    "points": "10.563",
     "softcorePoints": "0",
-    "truePoints": "68.903",
+    "truePoints": "70.997",
     "avatar": "https://media.retroachievements.org/UserPic/cowbas.png",
     "mastered": "48",
-    "beaten": "4",
+    "beaten": "5",
     "recentGames": [
       {
         "id": 2279,
@@ -19,9 +19,9 @@
         "console": "PC Engine/TurboGrafx-16",
         "cover": "https://media.retroachievements.org/Images/052489.png",
         "achievements": 48,
-        "unlocked": 14,
-        "points": 80,
-        "lastPlayed": "2026-12-08 16:41:48",
+        "unlocked": 29,
+        "points": 236,
+        "lastPlayed": "2026-12-08 20:01:49",
         "url": "https://retroachievements.org/game/2279"
       },
       {
