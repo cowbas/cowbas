@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-11T11:57:22.184Z",
+  "updatedAt": "2026-12-11T16:12:18.025Z",
   "live": {
     "isLive": false,
     "videoUrl": "",
-    "checkedAt": "2026-12-11T11:57:21.521Z"
+    "checkedAt": "2026-12-11T16:12:17.248Z"
   },
   "ra": {
     "points": "10.651",
@@ -21,7 +21,7 @@
         "achievements": 48,
         "unlocked": 40,
         "points": 324,
-        "lastPlayed": "2026-12-09 20:57:42",
+        "lastPlayed": "2026-12-11 13:46:33",
         "url": "https://retroachievements.org/game/2279"
       },
       {
@@ -49,48 +49,48 @@
     ],
     "recentAchievements": [
       {
-        "title": "The Start of Something Grand!",
-        "description": "Complete 25m",
-        "points": 5,
-        "game": "Donkey Kong",
-        "console": "Atari 2600",
-        "badge": "https://media.retroachievements.org/Badge/124570.png",
-        "date": "2026-07-02 00:34:24",
+        "title": "Picky Eater",
+        "description": "Complete the game without eating any vegetables.",
+        "points": 25,
+        "game": "Bonk's Adventure",
+        "console": "PC Engine/TurboGrafx-16",
+        "badge": "https://media.retroachievements.org/Badge/431552.png",
+        "date": "2026-12-09 20:56:51",
         "hardcore": true,
-        "url": "https://retroachievements.org/achievement/114044"
+        "url": "https://retroachievements.org/achievement/383011"
       },
       {
-        "title": "Barrel Breaker",
-        "description": "Destroy a barrel with a hammer",
-        "points": 1,
-        "game": "Donkey Kong",
-        "console": "Atari 2600",
-        "badge": "https://media.retroachievements.org/Badge/124573.png",
-        "date": "2026-07-02 00:34:06",
-        "hardcore": true,
-        "url": "https://retroachievements.org/achievement/114046"
-      },
-      {
-        "title": "Surprised Pikachu Face",
-        "description": "Have Pikachu be confused by the transformed Bill and be amazed when he changes back.",
-        "points": 1,
-        "game": "Achievement of the Week 2025 - Evergreen",
-        "console": "Events",
-        "badge": "https://media.retroachievements.org/Badge/92027.png",
-        "date": "2026-06-30 13:19:55",
-        "hardcore": true,
-        "url": "https://retroachievements.org/achievement/571465"
-      },
-      {
-        "title": "Track 5 Hands-Free",
-        "description": "Complete Track 5 without steering, crashing or overheating",
+        "title": "Hunger Strike",
+        "description": "Complete Round 4 without eating anything.",
         "points": 10,
-        "game": "Excitebike",
-        "console": "NES/Famicom",
-        "badge": "https://media.retroachievements.org/Badge/208982.png",
-        "date": "2026-06-28 18:29:49",
+        "game": "Bonk's Adventure",
+        "console": "PC Engine/TurboGrafx-16",
+        "badge": "https://media.retroachievements.org/Badge/431566.png",
+        "date": "2026-12-09 18:58:32",
         "hardcore": true,
-        "url": "https://retroachievements.org/achievement/23985"
+        "url": "https://retroachievements.org/achievement/383020"
+      },
+      {
+        "title": "Frozen Food",
+        "description": "Eat 135 fruits and vegetables in Round 3.",
+        "points": 10,
+        "game": "Bonk's Adventure",
+        "console": "PC Engine/TurboGrafx-16",
+        "badge": "https://media.retroachievements.org/Badge/431558.png",
+        "date": "2026-12-09 18:42:33",
+        "hardcore": true,
+        "url": "https://retroachievements.org/achievement/383015"
+      },
+      {
+        "title": "Chowed Down",
+        "description": "Eat every fruit and vegetable in the fruit and vegetable eating bonus game.",
+        "points": 5,
+        "game": "Bonk's Adventure",
+        "console": "PC Engine/TurboGrafx-16",
+        "badge": "https://media.retroachievements.org/Badge/431769.png",
+        "date": "2026-12-09 18:33:17",
+        "hardcore": true,
+        "url": "https://retroachievements.org/achievement/80727"
       }
     ]
   }
