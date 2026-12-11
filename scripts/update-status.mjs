@@ -91,23 +91,42 @@ async function fetchRA() {
     errors.push(e.message);
   }
 
-  // Últimas 4 conquistas
+    // Últimas 4 conquistas
   try {
-    const ach = await ra('API_GetUserRecentAchievements', { m: 525600 });
-    out.recentAchievements = (ach || [])
-      .sort((a, b) => String(b.Date).localeCompare(String(a.Date)))
-      .slice(0, 4)
-      .map((a) => ({
-        title: a.Title,
-        description: a.Description,
-        points: a.Points,
-        game: a.GameTitle,
-        console: a.ConsoleName,
-        badge: media(a.BadgeURL),
-        date: a.Date,
-        hardcore: !!a.HardcoreMode,
-        url: `https://retroachievements.org/achievement/${a.AchievementID}`
-      }));
+    const ts = (d) => Date.parse(String(d || '').replace(' ', 'T') + 'Z') || 0; // RA envia em UTC
+
+    // começa com janelas curtas e só amplia se não achar 4 conquistas
+    const windows = [1440, 10080, 43200, 525600]; // 1 dia, 7 dias, 30 dias, 1 ano
+    let ach = [];
+    for (const m of windows) {
+      ach = (await ra('API_GetUserRecentAchievements', { m })) || [];
+      console.log(`RA debug: janela ${m} min -> ${ach.length} conquistas`);
+      if (ach.length >= 4) break;
+    }
+
+    // remove duplicatas (softcore + hardcore), preferindo hardcore
+    const byId = new Map();
+    for (const a of ach) {
+      const cur = byId.get(a.AchievementID);
+      if (!cur || (a.HardcoreMode && !cur.HardcoreMode)) byId.set(a.AchievementID, a);
+    }
+
+    const sorted = [...byId.values()].sort(
+      (a, b) => ts(b.Date) - ts(a.Date) || Number(b.AchievementID) - Number(a.AchievementID)
+    );
+    console.log('RA debug: 4 mais recentes ->', sorted.slice(0, 4).map((a) => `${a.Date} | ${a.GameTitle} | ${a.Title}`));
+
+    out.recentAchievements = sorted.slice(0, 4).map((a) => ({
+      title: a.Title,
+      description: a.Description,
+      points: a.Points,
+      game: a.GameTitle,
+      console: a.ConsoleName,
+      badge: media(a.BadgeURL),
+      date: a.Date,
+      hardcore: !!a.HardcoreMode,
+      url: `https://retroachievements.org/achievement/${a.AchievementID}`
+    }));
   } catch (e) {
     errors.push(e.message);
   }
