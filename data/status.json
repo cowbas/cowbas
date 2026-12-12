@@ -1,18 +1,29 @@
 {
-  "updatedAt": "2026-12-12T05:45:05.103Z",
+  "updatedAt": "2026-12-12T21:49:24.125Z",
   "live": {
     "isLive": false,
     "videoUrl": "",
-    "checkedAt": "2026-12-12T05:45:04.603Z"
+    "checkedAt": "2026-12-12T21:49:23.601Z"
   },
   "ra": {
-    "points": "10.651",
+    "points": "10.676",
     "softcorePoints": "0",
-    "truePoints": "74.043",
+    "truePoints": "74.901",
     "avatar": "https://media.retroachievements.org/UserPic/cowbas.png",
     "mastered": "48",
     "beaten": "5",
     "recentGames": [
+      {
+        "id": 2279,
+        "title": "Bonk's Adventure",
+        "console": "PC Engine/TurboGrafx-16",
+        "cover": "https://media.retroachievements.org/Images/052489.png",
+        "achievements": 48,
+        "unlocked": 41,
+        "points": 349,
+        "lastPlayed": "2026-12-12 21:47:40",
+        "url": "https://retroachievements.org/game/2279"
+      },
       {
         "id": 228,
         "title": "Super Mario World",
@@ -23,17 +34,6 @@
         "points": 713,
         "lastPlayed": "2026-12-11 21:56:59",
         "url": "https://retroachievements.org/game/228"
-      },
-      {
-        "id": 2279,
-        "title": "Bonk's Adventure",
-        "console": "PC Engine/TurboGrafx-16",
-        "cover": "https://media.retroachievements.org/Images/052489.png",
-        "achievements": 48,
-        "unlocked": 40,
-        "points": 324,
-        "lastPlayed": "2026-12-11 13:46:33",
-        "url": "https://retroachievements.org/game/2279"
       },
       {
         "id": 253,
@@ -48,6 +48,17 @@
       }
     ],
     "recentAchievements": [
+      {
+        "title": "Grinning Ear to Ear",
+        "description": "Complete Round 2 with at least 115 smiley faces.",
+        "points": 25,
+        "game": "Bonk's Adventure",
+        "console": "PC Engine/TurboGrafx-16",
+        "badge": "https://media.retroachievements.org/Badge/431543.png",
+        "date": "2026-12-12 21:30:22",
+        "hardcore": true,
+        "url": "https://retroachievements.org/achievement/383002"
+      },
       {
         "title": "Picky Eater",
         "description": "Complete the game without eating any vegetables.",
@@ -80,17 +91,6 @@
         "date": "2026-12-09 18:42:33",
         "hardcore": true,
         "url": "https://retroachievements.org/achievement/383015"
-      },
-      {
-        "title": "Chowed Down",
-        "description": "Eat every fruit and vegetable in the fruit and vegetable eating bonus game.",
-        "points": 5,
-        "game": "Bonk's Adventure",
-        "console": "PC Engine/TurboGrafx-16",
-        "badge": "https://media.retroachievements.org/Badge/431769.png",
-        "date": "2026-12-09 18:33:17",
-        "hardcore": true,
-        "url": "https://retroachievements.org/achievement/80727"
       }
     ]
   }
