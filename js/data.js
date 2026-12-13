@@ -149,7 +149,7 @@ basicCommands: [
   /* ---------- Filtros de Webcam ---------- */
   filterCommands: [
     "!dançagatinho", "!farmaraura", "!pitbixa", "!capeta", "!lulinha",
-    "!careca", "!superman", "!capitaoamerica", "!homemdeferro", "!ag",
+    "!careca", "!capitaoamerica", "!homemdeferro", "!rafa",
     "!harrypotter", "!spider", "!jason", "!coringa", "!bigodao",
     "!caradecowboy", "!cartoon", "!fucinho", "!las", "!mascarabatman",
     "!oculosestiloso", "!oculosfodao", "!pestenegra", "!sembarba", "!sid",
