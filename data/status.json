@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-12T21:49:24.125Z",
+  "updatedAt": "2026-12-13T09:30:36.132Z",
   "live": {
     "isLive": false,
     "videoUrl": "",
-    "checkedAt": "2026-12-12T21:49:23.601Z"
+    "checkedAt": "2026-12-13T09:30:35.554Z"
   },
   "ra": {
-    "points": "10.676",
+    "points": "10.734",
     "softcorePoints": "0",
-    "truePoints": "74.901",
+    "truePoints": "76.739",
     "avatar": "https://media.retroachievements.org/UserPic/cowbas.png",
     "mastered": "48",
     "beaten": "5",
@@ -19,9 +19,9 @@
         "console": "PC Engine/TurboGrafx-16",
         "cover": "https://media.retroachievements.org/Images/052489.png",
         "achievements": 48,
-        "unlocked": 41,
-        "points": 349,
-        "lastPlayed": "2026-12-12 21:47:40",
+        "unlocked": 45,
+        "points": 407,
+        "lastPlayed": "2026-12-12 23:53:40",
         "url": "https://retroachievements.org/game/2279"
       },
       {
@@ -49,48 +49,48 @@
     ],
     "recentAchievements": [
       {
-        "title": "Grinning Ear to Ear",
-        "description": "Complete Round 2 with at least 115 smiley faces.",
+        "title": "Invincible",
+        "description": "Complete the boss rush without dying.",
         "points": 25,
         "game": "Bonk's Adventure",
         "console": "PC Engine/TurboGrafx-16",
-        "badge": "https://media.retroachievements.org/Badge/431543.png",
-        "date": "2026-12-12 21:30:22",
+        "badge": "https://media.retroachievements.org/Badge/431551.png",
+        "date": "2026-12-12 23:01:02",
         "hardcore": true,
-        "url": "https://retroachievements.org/achievement/383002"
+        "url": "https://retroachievements.org/achievement/383010"
       },
       {
-        "title": "Picky Eater",
-        "description": "Complete the game without eating any vegetables.",
+        "title": "Snack Break",
+        "description": "Have a snack during the boss rush.",
+        "points": 3,
+        "game": "Bonk's Adventure",
+        "console": "PC Engine/TurboGrafx-16",
+        "badge": "https://media.retroachievements.org/Badge/431550.png",
+        "date": "2026-12-12 22:56:42",
+        "hardcore": true,
+        "url": "https://retroachievements.org/achievement/383009"
+      },
+      {
+        "title": "Herbivore",
+        "description": "Eat 225 fruits and vegetables in Round 5.",
         "points": 25,
         "game": "Bonk's Adventure",
         "console": "PC Engine/TurboGrafx-16",
-        "badge": "https://media.retroachievements.org/Badge/431552.png",
-        "date": "2026-12-09 20:56:51",
+        "badge": "https://media.retroachievements.org/Badge/431560.png",
+        "date": "2026-12-12 22:53:11",
         "hardcore": true,
-        "url": "https://retroachievements.org/achievement/383011"
+        "url": "https://retroachievements.org/achievement/383016"
       },
       {
-        "title": "Hunger Strike",
-        "description": "Complete Round 4 without eating anything.",
-        "points": 10,
+        "title": "Up and Over",
+        "description": "Find a convenient shortcut in Round 5-3.",
+        "points": 5,
         "game": "Bonk's Adventure",
         "console": "PC Engine/TurboGrafx-16",
-        "badge": "https://media.retroachievements.org/Badge/431566.png",
-        "date": "2026-12-09 18:58:32",
+        "badge": "https://media.retroachievements.org/Badge/431549.png",
+        "date": "2026-12-12 22:23:13",
         "hardcore": true,
-        "url": "https://retroachievements.org/achievement/383020"
-      },
-      {
-        "title": "Frozen Food",
-        "description": "Eat 135 fruits and vegetables in Round 3.",
-        "points": 10,
-        "game": "Bonk's Adventure",
-        "console": "PC Engine/TurboGrafx-16",
-        "badge": "https://media.retroachievements.org/Badge/431558.png",
-        "date": "2026-12-09 18:42:33",
-        "hardcore": true,
-        "url": "https://retroachievements.org/achievement/383015"
+        "url": "https://retroachievements.org/achievement/383008"
       }
     ]
   }
