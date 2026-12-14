@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-14T01:39:11.288Z",
+  "updatedAt": "2026-12-14T17:01:59.960Z",
   "live": {
     "isLive": false,
     "videoUrl": "",
-    "checkedAt": "2026-12-14T01:39:10.503Z"
+    "checkedAt": "2026-12-14T17:01:59.139Z"
   },
   "ra": {
-    "points": "10.749",
+    "points": "10.759",
     "softcorePoints": "0",
-    "truePoints": "77.203",
+    "truePoints": "77.417",
     "avatar": "https://media.retroachievements.org/UserPic/cowbas.png",
-    "mastered": "48",
-    "beaten": "5",
+    "mastered": "49",
+    "beaten": "4",
     "recentGames": [
       {
         "id": 2279,
@@ -19,9 +19,9 @@
         "console": "PC Engine/TurboGrafx-16",
         "cover": "https://media.retroachievements.org/Images/052489.png",
         "achievements": 48,
-        "unlocked": 47,
-        "points": 422,
-        "lastPlayed": "2026-12-13 22:50:50",
+        "unlocked": 48,
+        "points": 432,
+        "lastPlayed": "2026-12-14 15:53:02",
         "url": "https://retroachievements.org/game/2279"
       },
       {
@@ -48,6 +48,17 @@
       }
     ],
     "recentAchievements": [
+      {
+        "title": "Hot Head",
+        "description": "Headbutt 60 hot rocks in volcano bonus game.",
+        "points": 10,
+        "game": "Bonk's Adventure",
+        "console": "PC Engine/TurboGrafx-16",
+        "badge": "https://media.retroachievements.org/Badge/431770.png",
+        "date": "2026-12-14 15:49:15",
+        "hardcore": true,
+        "url": "https://retroachievements.org/achievement/80728"
+      },
       {
         "title": "Winter Games",
         "description": "Play all 4 secret bonus games in Round 3.",
@@ -80,17 +91,6 @@
         "date": "2026-12-12 23:01:02",
         "hardcore": true,
         "url": "https://retroachievements.org/achievement/383010"
-      },
-      {
-        "title": "Snack Break",
-        "description": "Have a snack during the boss rush.",
-        "points": 3,
-        "game": "Bonk's Adventure",
-        "console": "PC Engine/TurboGrafx-16",
-        "badge": "https://media.retroachievements.org/Badge/431550.png",
-        "date": "2026-12-12 22:56:42",
-        "hardcore": true,
-        "url": "https://retroachievements.org/achievement/383009"
       }
     ]
   }
