@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-19T20:06:42.553Z",
+  "updatedAt": "2026-12-19T23:46:29.789Z",
   "live": {
     "isLive": false,
     "videoUrl": "",
-    "checkedAt": "2026-12-19T20:06:42.318Z"
+    "checkedAt": "2026-12-19T23:46:29.769Z"
   },
   "ra": {
-    "points": "10.769",
+    "points": "10.799",
     "softcorePoints": "0",
-    "truePoints": "77.409",
+    "truePoints": "77.543",
     "avatar": "https://media.retroachievements.org/UserPic/cowbas.png",
     "mastered": "49",
     "beaten": "4",
@@ -19,9 +19,9 @@
         "console": "SNES/Super Famicom",
         "cover": "https://media.retroachievements.org/Images/066498.png",
         "achievements": 111,
-        "unlocked": 29,
-        "points": 157,
-        "lastPlayed": "2026-12-19 20:05:13",
+        "unlocked": 33,
+        "points": 187,
+        "lastPlayed": "2026-12-19 23:41:14",
         "url": "https://retroachievements.org/game/253"
       },
       {
@@ -49,48 +49,48 @@
     ],
     "recentAchievements": [
       {
-        "title": "Sea Side Completionist",
-        "description": "[SMB3] Complete all stages and minigames in World 3",
+        "title": "Iced Land Completionist",
+        "description": "[SMB3] Complete all stages and minigames in World 6",
         "points": 10,
         "game": "Super Mario All-Stars",
         "console": "SNES/Super Famicom",
-        "badge": "https://media.retroachievements.org/Badge/384526.png",
-        "date": "2026-12-19 19:45:00",
+        "badge": "https://media.retroachievements.org/Badge/384529.png",
+        "date": "2026-12-19 22:28:52",
         "hardcore": true,
-        "url": "https://retroachievements.org/achievement/26982"
+        "url": "https://retroachievements.org/achievement/26985"
       },
       {
-        "title": "Hot Head",
-        "description": "Headbutt 60 hot rocks in volcano bonus game.",
-        "points": 10,
-        "game": "Bonk's Adventure",
-        "console": "PC Engine/TurboGrafx-16",
-        "badge": "https://media.retroachievements.org/Badge/431770.png",
-        "date": "2026-12-14 15:49:15",
+        "title": "A Chilly Reception",
+        "description": "[SMB3] Reach World 6 by completing The Sky",
+        "points": 1,
+        "game": "Christmas 2017 - Evergreen",
+        "console": "Events",
+        "badge": "https://media.retroachievements.org/Badge/384520.png",
+        "date": "2026-12-19 21:01:54",
         "hardcore": true,
-        "url": "https://retroachievements.org/achievement/80728"
+        "url": "https://retroachievements.org/achievement/659882"
       },
       {
-        "title": "Winter Games",
-        "description": "Play all 4 secret bonus games in Round 3.",
-        "points": 10,
-        "game": "Bonk's Adventure",
-        "console": "PC Engine/TurboGrafx-16",
-        "badge": "https://media.retroachievements.org/Badge/431545.png",
-        "date": "2026-12-13 20:17:13",
-        "hardcore": true,
-        "url": "https://retroachievements.org/achievement/383004"
-      },
-      {
-        "title": "Cave Games",
-        "description": "Play all 4 secret bonus games in Round 2.",
+        "title": "A Chilly Reception",
+        "description": "[SMB3] Reach World 6 by completing The Sky",
         "points": 5,
-        "game": "Bonk's Adventure",
-        "console": "PC Engine/TurboGrafx-16",
-        "badge": "https://media.retroachievements.org/Badge/431541.png",
-        "date": "2026-12-13 19:01:44",
+        "game": "Super Mario All-Stars",
+        "console": "SNES/Super Famicom",
+        "badge": "https://media.retroachievements.org/Badge/384520.png",
+        "date": "2026-12-19 21:01:54",
         "hardcore": true,
-        "url": "https://retroachievements.org/achievement/383000"
+        "url": "https://retroachievements.org/achievement/26977"
+      },
+      {
+        "title": "The Sky Completionist",
+        "description": "[SMB3] Complete all stages and minigames in World 5",
+        "points": 10,
+        "game": "Super Mario All-Stars",
+        "console": "SNES/Super Famicom",
+        "badge": "https://media.retroachievements.org/Badge/384528.png",
+        "date": "2026-12-19 21:01:41",
+        "hardcore": true,
+        "url": "https://retroachievements.org/achievement/26984"
       }
     ]
   }
