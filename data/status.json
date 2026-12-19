@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-19T11:52:13.867Z",
+  "updatedAt": "2026-12-19T16:44:17.747Z",
   "live": {
     "isLive": false,
     "videoUrl": "",
-    "checkedAt": "2026-12-19T11:52:13.279Z"
+    "checkedAt": "2026-12-19T16:44:16.918Z"
   },
   "ra": {
     "points": "10.759",
@@ -13,6 +13,17 @@
     "mastered": "49",
     "beaten": "4",
     "recentGames": [
+      {
+        "id": 253,
+        "title": "Super Mario All-Stars",
+        "console": "SNES/Super Famicom",
+        "cover": "https://media.retroachievements.org/Images/066498.png",
+        "achievements": 111,
+        "unlocked": 28,
+        "points": 147,
+        "lastPlayed": "2026-12-19 14:15:28",
+        "url": "https://retroachievements.org/game/253"
+      },
       {
         "id": 2279,
         "title": "Bonk's Adventure",
@@ -34,17 +45,6 @@
         "points": 713,
         "lastPlayed": "2026-12-11 21:56:59",
         "url": "https://retroachievements.org/game/228"
-      },
-      {
-        "id": 253,
-        "title": "Super Mario All-Stars",
-        "console": "SNES/Super Famicom",
-        "cover": "https://media.retroachievements.org/Images/066498.png",
-        "achievements": 111,
-        "unlocked": 28,
-        "points": 147,
-        "lastPlayed": "2026-12-05 09:14:37",
-        "url": "https://retroachievements.org/game/253"
       }
     ],
     "recentAchievements": [
