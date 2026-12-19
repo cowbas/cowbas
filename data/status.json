@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-19T16:44:17.747Z",
+  "updatedAt": "2026-12-19T20:06:42.553Z",
   "live": {
     "isLive": false,
     "videoUrl": "",
-    "checkedAt": "2026-12-19T16:44:16.918Z"
+    "checkedAt": "2026-12-19T20:06:42.318Z"
   },
   "ra": {
-    "points": "10.759",
+    "points": "10.769",
     "softcorePoints": "0",
-    "truePoints": "77.354",
+    "truePoints": "77.409",
     "avatar": "https://media.retroachievements.org/UserPic/cowbas.png",
     "mastered": "49",
     "beaten": "4",
@@ -19,9 +19,9 @@
         "console": "SNES/Super Famicom",
         "cover": "https://media.retroachievements.org/Images/066498.png",
         "achievements": 111,
-        "unlocked": 28,
-        "points": 147,
-        "lastPlayed": "2026-12-19 14:15:28",
+        "unlocked": 29,
+        "points": 157,
+        "lastPlayed": "2026-12-19 20:05:13",
         "url": "https://retroachievements.org/game/253"
       },
       {
@@ -48,6 +48,17 @@
       }
     ],
     "recentAchievements": [
+      {
+        "title": "Sea Side Completionist",
+        "description": "[SMB3] Complete all stages and minigames in World 3",
+        "points": 10,
+        "game": "Super Mario All-Stars",
+        "console": "SNES/Super Famicom",
+        "badge": "https://media.retroachievements.org/Badge/384526.png",
+        "date": "2026-12-19 19:45:00",
+        "hardcore": true,
+        "url": "https://retroachievements.org/achievement/26982"
+      },
       {
         "title": "Hot Head",
         "description": "Headbutt 60 hot rocks in volcano bonus game.",
@@ -80,17 +91,6 @@
         "date": "2026-12-13 19:01:44",
         "hardcore": true,
         "url": "https://retroachievements.org/achievement/383000"
-      },
-      {
-        "title": "Invincible",
-        "description": "Complete the boss rush without dying.",
-        "points": 25,
-        "game": "Bonk's Adventure",
-        "console": "PC Engine/TurboGrafx-16",
-        "badge": "https://media.retroachievements.org/Badge/431551.png",
-        "date": "2026-12-12 23:01:02",
-        "hardcore": true,
-        "url": "https://retroachievements.org/achievement/383010"
       }
     ]
   }
