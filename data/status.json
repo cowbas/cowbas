@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-21T12:45:02.048Z",
+  "updatedAt": "2026-12-21T21:32:30.156Z",
   "live": {
     "isLive": false,
     "videoUrl": "",
-    "checkedAt": "2026-12-21T12:45:01.805Z"
+    "checkedAt": "2026-12-21T21:32:29.865Z"
   },
   "ra": {
-    "points": "10.806",
+    "points": "10.856",
     "softcorePoints": "0",
-    "truePoints": "77.556",
+    "truePoints": "77.714",
     "avatar": "https://media.retroachievements.org/UserPic/cowbas.png",
     "mastered": "49",
     "beaten": "4",
@@ -19,9 +19,9 @@
         "console": "SNES/Super Famicom",
         "cover": "https://media.retroachievements.org/Images/066498.png",
         "achievements": 111,
-        "unlocked": 36,
-        "points": 194,
-        "lastPlayed": "2026-12-21 12:42:46",
+        "unlocked": 45,
+        "points": 244,
+        "lastPlayed": "2026-12-21 18:52:48",
         "url": "https://retroachievements.org/game/253"
       },
       {
@@ -49,48 +49,48 @@
     ],
     "recentAchievements": [
       {
-        "title": "Bite the Bullet",
-        "description": "[SMB1] Complete World 5",
+        "title": "A Boatload of Cash",
+        "description": "[SMB3] Summon a Treasure Ship",
         "points": 5,
         "game": "Super Mario All-Stars",
         "console": "SNES/Super Famicom",
-        "badge": "https://media.retroachievements.org/Badge/384451.png",
-        "date": "2026-12-21 12:33:55",
+        "badge": "https://media.retroachievements.org/Badge/384551.png",
+        "date": "2026-12-21 18:37:19",
         "hardcore": true,
-        "url": "https://retroachievements.org/achievement/26909"
+        "url": "https://retroachievements.org/achievement/27008"
       },
       {
-        "title": "A Warp Welcome",
-        "description": "[SMB1] Find a Warp Zone",
-        "points": 1,
+        "title": "I Feel the Power Through My Veins",
+        "description": "[SMB1] As Fire Mario, collect 4 more Fire Flowers without getting hit",
+        "points": 5,
         "game": "Super Mario All-Stars",
         "console": "SNES/Super Famicom",
-        "badge": "https://media.retroachievements.org/Badge/384465.png",
-        "date": "2026-12-21 12:06:32",
+        "badge": "https://media.retroachievements.org/Badge/620740.png",
+        "date": "2026-12-21 17:30:19",
         "hardcore": true,
-        "url": "https://retroachievements.org/achievement/26923"
+        "url": "https://retroachievements.org/achievement/541026"
       },
       {
-        "title": "Hidden Riches",
-        "description": "[SMB1] Find a bonus area",
-        "points": 1,
+        "title": "Scary 'Shrooms",
+        "description": "[SMB1] Complete World 4",
+        "points": 5,
         "game": "Super Mario All-Stars",
         "console": "SNES/Super Famicom",
-        "badge": "https://media.retroachievements.org/Badge/384466.png",
-        "date": "2026-12-21 12:03:55",
+        "badge": "https://media.retroachievements.org/Badge/384450.png",
+        "date": "2026-12-21 16:08:47",
         "hardcore": true,
-        "url": "https://retroachievements.org/achievement/26924"
+        "url": "https://retroachievements.org/achievement/26908"
       },
       {
-        "title": "Iced Land Completionist",
-        "description": "[SMB3] Complete all stages and minigames in World 6",
-        "points": 10,
+        "title": "Northern Lights",
+        "description": "[SMB1] Complete World 3",
+        "points": 5,
         "game": "Super Mario All-Stars",
         "console": "SNES/Super Famicom",
-        "badge": "https://media.retroachievements.org/Badge/384529.png",
-        "date": "2026-12-19 22:28:52",
+        "badge": "https://media.retroachievements.org/Badge/384449.png",
+        "date": "2026-12-21 15:41:53",
         "hardcore": true,
-        "url": "https://retroachievements.org/achievement/26985"
+        "url": "https://retroachievements.org/achievement/26907"
       }
     ]
   }
