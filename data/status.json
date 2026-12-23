@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-23T05:23:00.027Z",
+  "updatedAt": "2026-12-23T13:22:30.306Z",
   "live": {
     "isLive": false,
     "videoUrl": "",
-    "checkedAt": "2026-12-23T05:22:59.332Z"
+    "checkedAt": "2026-12-23T13:22:29.513Z"
   },
   "ra": {
     "points": "10.856",
     "softcorePoints": "0",
-    "truePoints": "77.714",
+    "truePoints": "77.417",
     "avatar": "https://media.retroachievements.org/UserPic/cowbas.png",
     "mastered": "49",
     "beaten": "4",
