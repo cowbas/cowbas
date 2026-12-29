@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-28T15:55:11.256Z",
+  "updatedAt": "2026-12-29T00:32:07.605Z",
   "live": {
     "isLive": false,
     "videoUrl": "",
-    "checkedAt": "2026-12-28T15:55:10.311Z"
+    "checkedAt": "2026-12-29T00:32:06.803Z"
   },
   "ra": {
     "points": "10.856",
@@ -21,8 +21,19 @@
         "achievements": 111,
         "unlocked": 45,
         "points": 244,
-        "lastPlayed": "2026-12-21 18:52:48",
+        "lastPlayed": "2026-12-28 18:25:44",
         "url": "https://retroachievements.org/game/253"
+      },
+      {
+        "id": 863,
+        "title": "Congo's Caper",
+        "console": "SNES/Super Famicom",
+        "cover": "https://media.retroachievements.org/Images/123703.png",
+        "achievements": 14,
+        "unlocked": 0,
+        "points": 0,
+        "lastPlayed": "2026-12-28 17:54:37",
+        "url": "https://retroachievements.org/game/863"
       },
       {
         "id": 2279,
@@ -34,17 +45,6 @@
         "points": 432,
         "lastPlayed": "2026-12-14 15:53:02",
         "url": "https://retroachievements.org/game/2279"
-      },
-      {
-        "id": 228,
-        "title": "Super Mario World",
-        "console": "SNES/Super Famicom",
-        "cover": "https://media.retroachievements.org/Images/126558.png",
-        "achievements": 89,
-        "unlocked": 89,
-        "points": 713,
-        "lastPlayed": "2026-12-11 21:56:59",
-        "url": "https://retroachievements.org/game/228"
       }
     ],
     "recentAchievements": [
