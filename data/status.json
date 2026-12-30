@@ -1,18 +1,29 @@
 {
-  "updatedAt": "2026-12-30T11:38:33.202Z",
+  "updatedAt": "2026-12-30T19:13:16.936Z",
   "live": {
     "isLive": false,
     "videoUrl": "",
-    "checkedAt": "2026-12-30T11:38:32.060Z"
+    "checkedAt": "2026-12-30T19:13:16.540Z"
   },
   "ra": {
-    "points": "10.856",
+    "points": "10.921",
     "softcorePoints": "0",
-    "truePoints": "77.541",
+    "truePoints": "77.704",
     "avatar": "https://media.retroachievements.org/UserPic/cowbas.png",
     "mastered": "49",
     "beaten": "4",
     "recentGames": [
+      {
+        "id": 209,
+        "title": "Dr. Robotnik's Mean Bean Machine",
+        "console": "Genesis/Mega Drive",
+        "cover": "https://media.retroachievements.org/Images/108516.png",
+        "achievements": 34,
+        "unlocked": 10,
+        "points": 65,
+        "lastPlayed": "2026-12-30 19:12:34",
+        "url": "https://retroachievements.org/game/209"
+      },
       {
         "id": 253,
         "title": "Super Mario All-Stars",
@@ -21,7 +32,7 @@
         "achievements": 111,
         "unlocked": 45,
         "points": 244,
-        "lastPlayed": "2026-12-28 18:25:44",
+        "lastPlayed": "2026-12-30 16:16:07",
         "url": "https://retroachievements.org/game/253"
       },
       {
@@ -34,63 +45,52 @@
         "points": 0,
         "lastPlayed": "2026-12-28 17:54:37",
         "url": "https://retroachievements.org/game/863"
-      },
-      {
-        "id": 2279,
-        "title": "Bonk's Adventure",
-        "console": "PC Engine/TurboGrafx-16",
-        "cover": "https://media.retroachievements.org/Images/052489.png",
-        "achievements": 48,
-        "unlocked": 48,
-        "points": 432,
-        "lastPlayed": "2026-12-14 15:53:02",
-        "url": "https://retroachievements.org/game/2279"
       }
     ],
     "recentAchievements": [
       {
-        "title": "A Boatload of Cash",
-        "description": "[SMB3] Summon a Treasure Ship",
-        "points": 5,
-        "game": "Super Mario All-Stars",
-        "console": "SNES/Super Famicom",
-        "badge": "https://media.retroachievements.org/Badge/384551.png",
-        "date": "2026-12-21 18:37:19",
+        "title": "Evasively",
+        "description": "Defeat Frankly in Scenario Mode on Hardest difficulty without using passwords.",
+        "points": 10,
+        "game": "Dr. Robotnik's Mean Bean Machine",
+        "console": "Genesis/Mega Drive",
+        "badge": "https://media.retroachievements.org/Badge/588364.png",
+        "date": "2026-12-30 18:27:50",
         "hardcore": true,
-        "url": "https://retroachievements.org/achievement/27008"
+        "url": "https://retroachievements.org/achievement/2962"
       },
       {
-        "title": "I Feel the Power Through My Veins",
-        "description": "[SMB1] As Fire Mario, collect 4 more Fire Flowers without getting hit",
+        "title": "Dull Spark",
+        "description": "Defeat Frankly in Scenario Mode without using passwords.",
         "points": 5,
-        "game": "Super Mario All-Stars",
-        "console": "SNES/Super Famicom",
-        "badge": "https://media.retroachievements.org/Badge/620740.png",
-        "date": "2026-12-21 17:30:19",
+        "game": "Dr. Robotnik's Mean Bean Machine",
+        "console": "Genesis/Mega Drive",
+        "badge": "https://media.retroachievements.org/Badge/588351.png",
+        "date": "2026-12-30 18:27:50",
         "hardcore": true,
-        "url": "https://retroachievements.org/achievement/541026"
+        "url": "https://retroachievements.org/achievement/2949"
       },
       {
-        "title": "Scary 'Shrooms",
-        "description": "[SMB1] Complete World 4",
-        "points": 5,
-        "game": "Super Mario All-Stars",
-        "console": "SNES/Super Famicom",
-        "badge": "https://media.retroachievements.org/Badge/384450.png",
-        "date": "2026-12-21 16:08:47",
+        "title": "Armed and Dangerous",
+        "description": "Defeat Arms in Scenario Mode on Hardest difficulty without using passwords.",
+        "points": 1,
+        "game": "Halloween 2026 - Camp RAvenge - Evergreen",
+        "console": "Events",
+        "badge": "https://media.retroachievements.org/Badge/588363.png",
+        "date": "2026-12-30 18:19:55",
         "hardcore": true,
-        "url": "https://retroachievements.org/achievement/26908"
+        "url": "https://retroachievements.org/achievement/639873"
       },
       {
-        "title": "Northern Lights",
-        "description": "[SMB1] Complete World 3",
-        "points": 5,
-        "game": "Super Mario All-Stars",
-        "console": "SNES/Super Famicom",
-        "badge": "https://media.retroachievements.org/Badge/384449.png",
-        "date": "2026-12-21 15:41:53",
+        "title": "Armed and Dangerous",
+        "description": "Defeat Arms in Scenario Mode on Hardest difficulty without using passwords.",
+        "points": 10,
+        "game": "Dr. Robotnik's Mean Bean Machine",
+        "console": "Genesis/Mega Drive",
+        "badge": "https://media.retroachievements.org/Badge/588363.png",
+        "date": "2026-12-30 18:19:55",
         "hardcore": true,
-        "url": "https://retroachievements.org/achievement/26907"
+        "url": "https://retroachievements.org/achievement/2961"
       }
     ]
   }
